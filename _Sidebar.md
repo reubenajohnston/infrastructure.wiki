@@ -1,4 +1,4 @@
-* [VMware](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare)
+* [VMWare](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare)
     * [Kali x86-64 VM](Kali-x86-64-VM)
     * [Ubuntu Server x86-64 VM](Ubuntu-x86-64-VM)
     * [CENTOS Stream x86-64 VM](CENTOS-Stream-x86-64-VM)
