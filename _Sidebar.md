@@ -6,3 +6,4 @@
     * [Docker On Kali](Docker-On-Kali)
     * [Docker On Ubuntu Server](Docker-On-Ubuntu)
     * [Docker On CENTOS Stream](Docker-On-CENTOS)
+* [MSSI-Lab](https://github.com/jhu-information-security-institute/infrastructure/wiki/MSSI-Lab)
