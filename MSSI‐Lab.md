@@ -1,0 +1,6 @@
+* MSSI-LAB
+    * [Accounts](https://wiki.isi.jhu.edu/index.php/MSSI_Accounts)
+    * [VPN client setup](VPN-client-setup)
+    * [Wifi access](https://wiki.isi.jhu.edu/index.php/WiFi)
+    * VSphere: `https://shrew.mssi-lab.isi.jhu.edu`
+    * [Shared NTFS folder](NTFS): `\\sitatunga.mssi-lab.isi.jhu.edu\Shared\sva`
