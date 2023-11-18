@@ -5,7 +5,7 @@
 * Install Vmware Workstation or Fusion (download and licensing details [here](VMWare))
 * Download the latest, 64-bit Kali *.iso [here](https://www.kali.org/downloads)
 # Installation
-* Create a new VM guest in Vmware by following the instructions **HERE**
+* Create a new VM guest in Vmware by following the instructions [here](VMWare)
 * Boot the new VM
 * Go through the steps to install Kali in the virtual machine
     * Select graphical install
@@ -52,6 +52,6 @@
 * Useful tool to customize applications menu and make shortcuts from terminal commands - `$ sudo apt-get install alacarte`
 
 # Useful websites
-* https://www.kali.org/news/official-kali-linux-docker-images/
+* https://www.kali.org/news/official-kali-linux-docker-images
 * https://gitlab.com/kalilinux/build-scripts/kali-docker
 * https://medium.com/@airman604/installing-docker-in-kali-linux-2017-1-fbaa4d1447fe
