@@ -5,5 +5,7 @@ Useful information related to the MSSI-Lab
 * VSphere: `https://shrew.mssi-lab.isi.jhu.edu`
 * Shared NTFS folder: `\\sitatunga.mssi-lab.isi.jhu.edu\Shared`
     * To mount above share from Linux
-    * `$ sudo mkdir /mnt/cifs`
-    * `$ sudo mount -t cifs //sitatunga.mssi-lab.isi.jhu.edu/shared -o username=<MSSI-LAB-USERNAME-HERE> /mnt/cifs`
+        ```
+        $ sudo mkdir /mnt/cifs`
+        $ sudo mount -t cifs //sitatunga.mssi-lab.isi.jhu.edu/shared -o username=<MSSI-LAB-USERNAME-HERE> /mnt/cifs
+        ```
