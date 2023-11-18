@@ -4,3 +4,6 @@ Useful information related to the MSSI-Lab
 * [Wifi access](https://wiki.isi.jhu.edu/index.php/WiFi)
 * VSphere: `https://shrew.mssi-lab.isi.jhu.edu`
 * [Shared NTFS folder](NTFS): `\\sitatunga.mssi-lab.isi.jhu.edu\Shared`
+    * To mount above share from Linux
+    * `$ sudo mkdir /mnt/cifs`
+    * `$ sudo mount -t cifs //sitatunga.mssi-lab.isi.jhu.edu/shared -o username=<MSSI-LAB-USERNAME-HERE> /mnt/cifs`
