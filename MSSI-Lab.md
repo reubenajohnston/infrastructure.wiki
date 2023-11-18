@@ -9,3 +9,4 @@ Useful information related to the MSSI-Lab
         $ sudo mkdir /mnt/cifs`
         $ sudo mount -t cifs //sitatunga.mssi-lab.isi.jhu.edu/shared -o username=<MSSI-LAB-USERNAME-HERE> /mnt/cifs
         ```
+    * Copy large files using `$ sudo rsync -av --progress <SOURCEFILENAME> <DESTINATIONFILENAME>`
