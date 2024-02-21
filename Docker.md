@@ -38,8 +38,8 @@
     * Name the disk file <OS> <VER>-Docker and save it in the same directory as your VM (e.g., Kali 2020.3-docker) and select finish
     * Reboot the VM
 * Prepare the partition
-    * Run gparted to determine the device of the new disk ($ sudo gparted)
-    * New device should be unallocated and the same size that was specified above (e.g., /dev/sdb)
+    * Run gparted to determine the device of the new disk (`$ sudo gparted`)
+    * New device should be unallocated and the same size that was specified above (e.g., `/dev/sdb`)
     * Create a msdos partition table on the device using Device->Create Partition Table
     * Create a new ext4 partition on it using Partition->New and specify docker for Label, ext4 for File system
     * Select apply all operations (checkbox in toolbar)
@@ -49,7 +49,7 @@
 # Customizing storage management for Docker containers
 * Create a new hard disk device and ext4 partition as described above (e.g., /dev/sdb and /dev/sdb1)
 * If you have installed Docker already
-    * Backup current folder: `# mv /var/lib/docker /var/lib/docker-backup && mkdir /var/lib/docker
+    * Backup current folder: `# mv /var/lib/docker /var/lib/docker-backup && mkdir /var/lib/docker`
     * Mount the new ext4 partition: `# mount /dev/sdb1 /var/lib/docker`
     * Copy contents from original into new folder: `# cp -rf /var/lib/docker-backup/* /var/lib/docker`
 * Otherwise
