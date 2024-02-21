@@ -1,14 +1,21 @@
 # Install Docker on Ubuntu server x86-64
 * See [here](https://docs.docker.com/engine/install/ubuntu) for more information
-* Install dependencies using `$ sudo apt-get install ca-certificates curl gnupg lsb-release`
+* Install dependencies using `$ sudo apt-get install ca-certificates curl`
 * Add Docker’s official GPG key: 
     ```
-    $ sudo mkdir -p /etc/apt/keyrings
-    $ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+    $ sudo install -m 0755 -d /etc/apt/keyrings
+    $ sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+    $ sudo chmod a+r /etc/apt/keyrings/docker.asc
     ```
-* Setup the repository using: `$ echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null`
+* Setup the repository using:
+    ```
+    $ echo \
+      "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+      $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
+      sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+    ```
 * Update APT using `$ sudo apt-get update`
-* Install Docker Engine using `$ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin`
+* Install Docker packages using `$ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
 * Enable permissions for your user (requires logout or reboot): `# usermod -aG docker <USERNAME>`
 * Create virtual disk for Docker as outlined [here](Docker)
 * Customize storage management for Docker as outlined [here](Docker)
