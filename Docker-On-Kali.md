@@ -1,12 +1,19 @@
 # Install Docker on Kali
 * See [here](https://www.kali.org/docs/containers/installing-docker-on-kali/) and [here](https://docs.docker.com/engine/install/debian/) for more information
-* Install dependencies using `$ sudo apt-get install ca-certificates curl gnupg lsb-release`
+* Install dependencies using `$ sudo apt-get install ca-certificates curl`
 * Add Docker’s official GPG key: 
     ```
-    $ sudo mkdir -p /etc/apt/keyrings
-    $ curl -fsSL https://download.docker.com/linux/debian/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+    $ sudo install -m 0755 -d /etc/apt/keyrings
+    $ sudo curl -fsSL https://download.docker.com/linux/debian/gpg -o /etc/apt/keyrings/docker.asc
+    $ sudo chmod a+r /etc/apt/keyrings/docker.asc
     ```
-* Setup the repository using: `$ echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/debian bullseye stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null`
+* Setup the repository using: 
+    ```
+    echo \
+      "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/debian \
+      $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
+      sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+    ```
 * Update APT using `$ sudo apt-get update`
 * Install Docker Engine using `$ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin`
 * Enable permissions for your user (requires logout or reboot): `# usermod -aG docker <USERNAME>`
