@@ -15,7 +15,6 @@
     ```
 * Update APT using `$ sudo apt-get update`
 * Install Docker Engine using `$ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
-* Create a docker group: `# groupadd docker`
 * Enable permissions for your user (requires logout or reboot): `# usermod -aG docker <USERNAME>`
 * Create virtual disk for Docker as outlined [here](Docker)
 * Customize storage management for Docker as outlined [here](Docker)
