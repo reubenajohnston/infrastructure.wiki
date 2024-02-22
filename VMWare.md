@@ -72,3 +72,17 @@
 * Use Windows Device manager to specify COM port settings for each USB-serial device (in port settings->bits per second/data bits/parity/stop bits/flow control and in advanced port settings->COM port number)
 * In your Guest VM, create Serial port hardware devices for each and specify `Use physical serial port` and select the desired COMX port
 * The device mapping is: `Serial Port - /dev/ttyS0`, `Serial Port 2 - /dev/ttyS1`, `Serial Port 3 - /dev/ttyS2`, `Serial Port 4 - /dev/ttyS3`
+# Create private virtual network
+* In VMware, go to `Edit->Virtual Network Editor ...`
+* Click the `Change Settings` button and approve using administrator privileges
+* Select `VMnet1` network
+* VMnet information should already be set to `Host-only`
+* Deselect `Use local DHCP service to distribute IP address to VMs` (we will be running one from a container on the Infrastructure VM)
+* Update the `Subnet IP` to `192.168.25.0`
+* Hit `OK` and close the editor window
+# Add additional virtual network adapters and set them to private `VMnet1` Network connection
+* With your VM selected in VMware, open `VM->Settings`
+* Select `Add`
+* When prompted, select `Network Adapter` and click `Finish`
+* Back in the Settings window, select the newly created Network Adapter
+* For its `Network connection` setting, specify `Custom` and then select `VMnet1 (Host-only)` from the combobox
