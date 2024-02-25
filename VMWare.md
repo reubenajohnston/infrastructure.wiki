@@ -9,7 +9,6 @@
 * VMware product options
     * For PCs running Linux- or Windows-based host OS, install latest VMware Workstation ([docs](https://docs.vmware.com/en/VMware-Workstation-Pro))
     * For PCs running Apple-based host OS, install latest VMware Fusion ([docs](https://docs.vmware.com/en/VMware-Fusion))
-    * MSSI-lab hosts a VMware VSphere server for creation of cloud-based VMs ([docs](https://docs.vmware.com/en/VMware-vSphere))
 # Create a new VM
 * Select File->New Virtual Machine
 * At the welcome dialog, select “Custom (advanced)” and click “Next”
