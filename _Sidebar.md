@@ -6,6 +6,8 @@
     * [Docker On Kali](Docker-On-Kali)
     * [Docker On Ubuntu Server](Docker-On-Ubuntu)
     * [Docker On CENTOS Stream](Docker-On-CENTOS)
+* Networking
+    * [Localhost resolver](Localhost-resolver)
 * [MSSI-Lab](https://github.com/jhu-information-security-institute/infrastructure/wiki/MSSI-Lab)
     * [VPN client setup](VPN-client-setup)
 * [General software](https://github.com/jhu-information-security-institute/infrastructure/wiki/General-software)
