@@ -1,6 +1,7 @@
 # Network design
 ![image](https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/956dd0ec-6c34-4d89-aaf9-85f18a4cdc70)
 * Created using [yed](https://www.yworks.com/yed-live).  Design file is [self-hosted infrastructure.graphml](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/documentation/self-hosted%20infrastructure.graphml).
+![image](https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/08a1290f-e5f2-4ff7-82f4-61941a80decd)
 
 # General steps
 1. Obtain VMware and install it (see [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare))
