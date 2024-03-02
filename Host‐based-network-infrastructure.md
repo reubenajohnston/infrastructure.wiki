@@ -15,3 +15,13 @@
 1. Follow the [attackVm-README.md](TODO) to setup networking in the attack host
     1. Open nm-connection-editor and setup eth0 and eth1 adapters
     1. Install a localhost resolver (see https://github.com/jhu-information-security-institute/infrastructure/wiki/Localhost-resolver)
+
+# Verify VM setup
+Use the following to confirm DNS and routing are working in our netsec-docker.isi.jhu.edu subnet and with the Internet.
+* Run `ifconfig` to confirm ip addresses are correct
+* Ensure DNS is setup properly by testing both an internet host and netsec-docker host
+  * `$ nslookup www.google.com`
+  * `$ nslookup dhcp.netsec-docker.isi.jhu.edu`
+* Ensure routing is setup properly by testing both an internet host and netsec-docker host
+  * `$ ping www.google.com`
+  * `$ ping dhcp.netsec-docker.isi.jhu.edu`
