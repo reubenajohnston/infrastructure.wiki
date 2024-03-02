@@ -6,7 +6,7 @@ This network is used to explore malicious attacks against servers running within
 _Design above was created using [yed](https://www.yworks.com/yed-live).  Its design file is [self-hosted infrastructure.graphml](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/documentation/self-hosted%20infrastructure.graphml)._
 
 The network design is implemented using a combination of virtual machines and containers.  The image below illustrates how they are used together.
-![image](https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/45bd1e76-550e-4d1a-98f5-efd0055b955f)
+<img src="https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/45bd1e76-550e-4d1a-98f5-efd0055b955f" width="500">
 
 The network architecture details are depicted in the diagram below.
 ![image](https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/08a1290f-e5f2-4ff7-82f4-61941a80decd)
