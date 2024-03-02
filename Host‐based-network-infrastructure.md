@@ -51,7 +51,7 @@ Use the following to confirm DNS and routing are working in our netsec-docker.is
 # Installation of security mechanisms
 1. Follow the [Suricata](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/suricata/README.md) for Ubuntu instructions to install an intrusion detection system in the infrastructure VM
 1. (Todo) Follow the [idmVm-README.md](TODO) instructions to setup networking in the CentOS identity management host
-1. (Todo) Follow the SELKS instructions to setup a security information event monitoring system in the infrastructure VM
+1. (Todo) Follow the SELKS instructions to setup a security information event monitoring system in the infrastructure VM (Note, this replaces the Suricata container described above)
 
 # Troubleshooting
 * Containers should have Internet connectivity but are not configured with public domain name servers (e.g., see their `/etc/resolv.conf`).
