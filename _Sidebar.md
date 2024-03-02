@@ -7,7 +7,7 @@
     * [Docker On Ubuntu Server](Docker-On-Ubuntu)
     * [Docker On CENTOS Stream](Docker-On-CENTOS)
 * Networking
-    * [host-based network infrastructure](host-based-network-infrastructure)
+    * [host-based network infrastructure](Host%E2%80%90based-network-infrastructure)
     * [Localhost resolver](Localhost-resolver)
 * [MSSI-Lab](https://github.com/jhu-information-security-institute/infrastructure/wiki/MSSI-Lab)
     * [VPN client setup](VPN-client-setup)
