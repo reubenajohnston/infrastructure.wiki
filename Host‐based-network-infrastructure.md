@@ -43,4 +43,5 @@ Use the following to confirm DNS and routing are working in our netsec-docker.is
         nameserver <IPADDRESSOFINTERNETROUTER>
         nameserver 8.8.8.8
         ```
+    * Make sure to revert it back afterwards
 * If your container build fails due to DNS not working, follow the 'Specify DNS servers for Docker' [here](https://docs.docker.com/engine/install/troubleshoot)
