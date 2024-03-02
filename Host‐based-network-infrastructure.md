@@ -43,6 +43,7 @@ Use the following to confirm DNS and routing are working in our netsec-docker.is
 * Ensure routing is setup properly by testing both an internet host and netsec-docker host
   * `$ ping www.google.com`
   * `$ ping dhcp.netsec-docker.isi.jhu.edu`
+* Note that public DNS is not setup in the containers.  See the Troubleshooting section below.
 
 # Troubleshooting
 * Containers should have Internet connectivity but are not configured with public domain name servers (e.g., see their `/etc/resolv.conf`).
