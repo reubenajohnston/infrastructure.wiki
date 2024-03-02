@@ -9,7 +9,7 @@ The network design is implemented using a combination of virtual machines and co
 
 <img src="https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/b6229a98-d695-431e-8229-f76935e2c244" width="500">
 
-The concept above is not unlike the layered planes of reality in The Matrix movie.
+The concept above is not unlike the layered planes of reality in The Matrix movie.  Consider if we had identical operating system running on host, in a VM, and in a container.  A process named `Neo` that is running in any of them would not know otherwise, as from its perspective, they are all the same OS.
 
 <img src="https://www.themoviedb.org/t/p/w1000_and_h563_face/8K9qHeM6G6QjQN0C5XKFGvK5lzM.jpg" width="250">
 
