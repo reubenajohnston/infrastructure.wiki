@@ -8,13 +8,16 @@
 1. Obtain VMware and install it (see [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare))
 1. Setup VMnet1 private network as detailed [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare).
 1. Create Ubuntu Server, CentOs, and Kali VMs (all with Docker)
-    1. Create Ubuntu server VM as described on [Ubuntu-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Ubuntu-x86-64-VM)
-    1. Install Docker in the Ubuntu server VM as described on [Docker-on-Ubuntu](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Ubuntu)
-    1. Clone the Ubuntu Server VM into a second instance that will be used for the target host (main instance will be the main infrastructure host)
-    1. Create CentOS VM as described on [CENTOS-Stream-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/CENTOS-Stream-x86-64-VM).  This will be used for the identity management host.
-    1. Install Docker in the CentOS VM as described on [Docker-On-CENTOS](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-CENTOS)
-    1. Create Kali VM as described on [Kali-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Kali-x86-64-VM)
-    1. Install Docker in the Kali VM as described on [Docker-On-Kali](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Kali)
+    1. Ubuntu Server VMs
+        1. Create Ubuntu server VM as described on [Ubuntu-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Ubuntu-x86-64-VM)
+        1. Install Docker in the Ubuntu server VM as described on [Docker-on-Ubuntu](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Ubuntu)
+        1. Clone the Ubuntu Server VM into a second instance that will be used for the target host (main instance will be the main infrastructure host)
+    1. CentOS VM
+        1. Create CentOS VM as described on [CENTOS-Stream-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/CENTOS-Stream-x86-64-VM).  This will be used for the identity management host.
+        1. Install Docker in the CentOS VM as described on [Docker-On-CENTOS](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-CENTOS)
+    1. Kali VM
+        1. Create Kali VM as described on [Kali-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Kali-x86-64-VM)
+        1. Install Docker in the Kali VM as described on [Docker-On-Kali](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Kali)
 1. Follow the [infrastructureVm-README.md](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/UbuntuServerX86-64/infrastructureVm-README.md) to setup networking in the main infrastructure host
 1. Follow the [targetVm-README.md](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/UbuntuServerX86-64/targetVm-README.md) to setup networking in the target host
 1. (Todo) Follow the [idmVm-README.md](TODO) instructions to setup networking in the CentOS identity management host 
