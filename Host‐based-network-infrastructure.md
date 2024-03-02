@@ -7,7 +7,7 @@ _Design above was created using [yed](https://www.yworks.com/yed-live).  Its des
 
 The network design is implemented using a combination of virtual machines and containers.  The image below illustrates how they are used together.
 
-<img src="https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/45bd1e76-550e-4d1a-98f5-efd0055b955f" width="500">
+<img src="https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/b6229a98-d695-431e-8229-f76935e2c244" width="500">
 
 The network architecture details are depicted in the diagram below.
 ![image](https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/08a1290f-e5f2-4ff7-82f4-61941a80decd)
