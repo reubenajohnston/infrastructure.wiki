@@ -5,9 +5,12 @@ This network is used to explore malicious attacks against servers running within
 
 _Design above was created using [yed](https://www.yworks.com/yed-live).  Its design file is [self-hosted infrastructure.graphml](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/documentation/self-hosted%20infrastructure.graphml)._
 
-The network design is implemented using a combination of virtual machines and containers.  The image below illustrates how they are used together.  It is not unlike the layered planes of reality in The Matrix movie.
+The network design is implemented using a combination of virtual machines and containers.  The image below illustrates how they are used together.
 
 <img src="https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/b6229a98-d695-431e-8229-f76935e2c244" width="500">
+
+The concept above is not unlike the layered planes of reality in The Matrix movie.
+
 <img src="https://www.themoviedb.org/t/p/w1000_and_h563_face/8K9qHeM6G6QjQN0C5XKFGvK5lzM.jpg" width="250">
 
 The network architecture details are depicted in the diagram below.
