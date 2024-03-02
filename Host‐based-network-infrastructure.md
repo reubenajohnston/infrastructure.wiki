@@ -32,7 +32,6 @@ The network architecture details are depicted in the diagram below.
         1. Install Docker in the Kali VM as described on [Docker-On-Kali](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Kali)
 1. Follow the [infrastructureVm-README.md](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/UbuntuServerX86-64/infrastructureVm-README.md) to setup networking in the main infrastructure host
 1. Follow the [targetVm-README.md](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/UbuntuServerX86-64/targetVm-README.md) to setup networking in the target host
-1. (Todo) Follow the [idmVm-README.md](TODO) instructions to setup networking in the CentOS identity management host 
 1. Setup networking in the attack host
     1. Open nm-connection-editor and setup eth0 and eth1 adapters
     1. Install a localhost resolver by following the instructions [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/Localhost-resolver).  It is also possible that we can configure NetworkManager to address the DNS resolution problem in Kali, to eliminate this step.
@@ -48,6 +47,11 @@ Use the following to confirm DNS and routing are working in our netsec-docker.is
   * `$ ping www.google.com`
   * `$ ping dhcp.netsec-docker.isi.jhu.edu`
 * Note that public DNS is not setup in the containers.  See the Troubleshooting section below.
+
+# Installation of security mechanisms
+1. Follow the [Suricata](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/suricata/README.md) for Ubuntu instructions to install an intrusion detection system
+1. (Todo) Follow the [idmVm-README.md](TODO) instructions to setup networking in the CentOS identity management host
+1. (Todo) Follow the SELKS instructions to setup a security information event monitoring system.
 
 # Troubleshooting
 * Containers should have Internet connectivity but are not configured with public domain name servers (e.g., see their `/etc/resolv.conf`).
