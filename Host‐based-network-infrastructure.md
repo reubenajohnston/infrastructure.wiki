@@ -21,9 +21,9 @@
 1. Follow the [infrastructureVm-README.md](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/UbuntuServerX86-64/infrastructureVm-README.md) to setup networking in the main infrastructure host
 1. Follow the [targetVm-README.md](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/UbuntuServerX86-64/targetVm-README.md) to setup networking in the target host
 1. (Todo) Follow the [idmVm-README.md](TODO) instructions to setup networking in the CentOS identity management host 
-1. (Todo) Follow the [attackVm-README.md](TODO) to setup networking in the attack host
+1. Setup networking in the attack host
     1. Open nm-connection-editor and setup eth0 and eth1 adapters
-    1. Install a localhost resolver (see https://github.com/jhu-information-security-institute/infrastructure/wiki/Localhost-resolver)
+    1. Install a localhost resolver by following the instructions [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/Localhost-resolver)
 
 # Verify VM setup
 Use the following to confirm DNS and routing are working in our netsec-docker.isi.jhu.edu subnet and with the Internet.
