@@ -24,6 +24,7 @@
 1. Setup networking in the attack host
     1. Open nm-connection-editor and setup eth0 and eth1 adapters
     1. Install a localhost resolver by following the instructions [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/Localhost-resolver).  It is also possible that we can configure NetworkManager to address the DNS resolution problem in Kali, to eliminate this step.
+1. Install Portainer as described [here](Portainer)
 
 # Verify VM setup
 Use the following to confirm DNS and routing are working in our netsec-docker.isi.jhu.edu subnet and with the Internet.
