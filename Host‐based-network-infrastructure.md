@@ -8,7 +8,7 @@ _Design above was created using [yed](https://www.yworks.com/yed-live).  Its des
 The network design is implemented using a combination of virtual machines and containers.  The image below illustrates how they are used together.  It is not unlike the layered planes of reality in The Matrix movie.
 
 <img src="https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/b6229a98-d695-431e-8229-f76935e2c244" width="500">
-<img src="https://www.themoviedb.org/t/p/w1000_and_h563_face/8K9qHeM6G6QjQN0C5XKFGvK5lzM.jpg" witdh="250">
+<img src="https://www.themoviedb.org/t/p/w1000_and_h563_face/8K9qHeM6G6QjQN0C5XKFGvK5lzM.jpg" width="250">
 
 The network architecture details are depicted in the diagram below.
 ![image](https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/08a1290f-e5f2-4ff7-82f4-61941a80decd)
