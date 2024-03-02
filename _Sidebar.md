@@ -8,7 +8,7 @@
     * [Docker On CENTOS Stream](Docker-On-CENTOS)
     * [Portainer](Portainer)
 * Networking
-    * [host-based network infrastructure](Host%E2%80%90based-network-infrastructure)
+    * [Host-based network infrastructure](Host%E2%80%90based-network-infrastructure)
     * [Localhost resolver](Localhost-resolver)
 * [MSSI-Lab](https://github.com/jhu-information-security-institute/infrastructure/wiki/MSSI-Lab)
     * [VPN client setup](VPN-client-setup)
