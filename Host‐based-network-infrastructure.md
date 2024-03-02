@@ -1,5 +1,5 @@
 # Network design
-This network is used to explore malicious attacks against servers running within this private network.  E.g., it is a safe area to perform denial-of-service attacks on a www server.  The general network design is depicted in the diagram below.
+This network is used to explore malicious attacks against servers running within this private network.  E.g., it is a safe area to perform denial-of-service attacks on a private www server that is also hosted by this network.  The general network design is depicted in the diagram below.
 
 <img src="https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/956dd0ec-6c34-4d89-aaf9-85f18a4cdc70" width="500">
 
