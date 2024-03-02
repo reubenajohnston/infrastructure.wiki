@@ -36,7 +36,7 @@ Use the following to confirm DNS and routing are working in our netsec-docker.is
   * `$ ping dhcp.netsec-docker.isi.jhu.edu`
 
 # Troubleshooting
-* Containers using VMnet1 do not have Internet connectivity
+* Containers using VMnet1 do not have Internet connectivity.  More specifically, DNS to Internet is intentionally not configured.
     * Temporarily add nameservers if you need to install something by updating `/etc/resolv.conf` within the container
         ```
         nameserver <IPADDRESSOFINTERNETROUTER>
