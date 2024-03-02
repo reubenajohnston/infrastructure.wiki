@@ -37,7 +37,7 @@ Use the following to confirm DNS and routing are working in our netsec-docker.is
   * `$ ping dhcp.netsec-docker.isi.jhu.edu`
 
 # Troubleshooting
-* Containers should have Internet connectivity but are not configured with public domain name servers (e.g., see their /etc/resolve.conf).
+* Containers should have Internet connectivity but are not configured with public domain name servers (e.g., see their `/etc/resolv.conf`).
     * Temporarily add nameservers if you need to install something by updating `/etc/resolv.conf` within the container
         ```
         nameserver <IPADDRESSOFINTERNETROUTER>
