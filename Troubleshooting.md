@@ -11,7 +11,13 @@
 * [tcpdump](https://linux.die.net/man/8/tcpdump): Tcpdump prints out a description of the contents of packets on a network interface that match the boolean expression.
 
 # Routing
+* Do you have connectivity from host1 to host2?  E.g., can you ping from host1 and get a response from host2?  If not, where is the connection breaking when you use traceroute from host1 to host2?
 
 # Domain name resolution
+* Is DNS resolution working for the subnet of interest?  E.g., what DNS server is being used for resolution when you query a particular hostname from that subnet via dig or nslookup?  Is the DNS server running without error?
 
 # IP addresses
+* Is the IP address properly configured for the host of interest?  E.g., is DHCP properly setting a specific address for the hostname per the MAC address of the network adapter or interest or is it properly setting an IP address from the general pool of addresses in the subnet?  If not, what DHCP server is being used and is it running without error?  Is it setup with the proper MAC addresses for each network adapter that is not initializing properly?  Is the IP address setup properly in DNS server if it is providing the addresses to the DHCP server?
+
+# Servers
+* Is the server you are attempting to use running on host2?  E.g., can you netstat on host2 and see the port listed as actively listening?  Is the server process running without errors when you check its status via systemctl or journalctl?
