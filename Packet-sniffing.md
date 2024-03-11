@@ -26,5 +26,6 @@ eth0: flags=4419&lt;UP,BROADCAST,RUNNING,<b>PROMISC</b>,MULTICAST&gt;  mtu 1500
     * Reboot the raspberry pi to restore to normal operation
 
 # Useful sites
-* [download](https://www.wireshark.org/download.html) (tool and documentation)
-* [user's guide](https://www.wireshark.org/docs/wsug_html_chunked)
+* [Wireshark download](https://www.wireshark.org/download.html) (tool and documentation)
+* [Wireshark user's guide](https://www.wireshark.org/docs/wsug_html_chunked)
+* [tcpdump documentation](https://www.tcpdump.org/index.html#documentation)
