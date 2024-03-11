@@ -9,7 +9,7 @@ The network design is implemented using a combination of virtual machines and co
 
 <img src="https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/b6229a98-d695-431e-8229-f76935e2c244" width="500">
 
-The concept above can run identical operating systems on host or VM or container, and is not unlike the layered planes of reality presented in The Matrix movie.  A process named `Neo` that is running in any of them would not know otherwise, as from its perspective, they are all the same OS.  Below is an image from The Matrix where Neo visualizes that his current form of reality is a virtual environment in a computer program.
+The concept above can run identical operating systems on host or VM or container, and is not unlike the layered planes of reality presented in The Matrix movie.  E.g., a process named `Neo` that is running in any of them would not know otherwise, as from its perspective, they are all the same OS.  Below is an image from The Matrix where Neo visualizes that his current form of reality is a virtual environment in a computer program.
 
 <img src="https://www.themoviedb.org/t/p/w1000_and_h563_face/8K9qHeM6G6QjQN0C5XKFGvK5lzM.jpg" width="250">
 
