@@ -5,7 +5,7 @@
 * Install Vmware Workstation or Fusion (download and licensing details [here](VMWare))
 * Download the latest, 64-bit Kali *.iso [here](https://www.kali.org/downloads)
 # Installation
-* Create a new VM guest in Vmware by following the instructions **HERE**
+* Create a new VM guest in Vmware by following the instructions [here](VMWare)
 * Boot the new VM
 * Go through the steps to install Kali in the virtual machine
     * Select graphical install
