@@ -20,4 +20,4 @@
 * Is the IP address properly configured for the host of interest?  E.g., is DHCP properly setting a specific address for the hostname per the MAC address of the network adapter or interest or is it properly setting an IP address from the general pool of addresses in the subnet?  If not, what DHCP server is being used and is it running without error?  Is it setup with the proper MAC addresses for each network adapter that is not initializing properly?  Is the IP address setup properly in DNS server if it is providing the addresses to the DHCP server?
 
 # Servers
-* Is the server you are attempting to use running on host2?  E.g., can you netstat on host2 and see the port listed as actively listening?  Is the server process running without errors when you check its status via systemctl or journalctl?
+* Is the server you are attempting to use running on host2?  E.g., can you netstat on host2 and see the port listed as actively listening?  Is the server process running without errors when you check its status via systemctl or journalctl?  Is there a firewall that is actively blocking the listening port?
