@@ -10,7 +10,7 @@
 * Networking
     * [Host-based network infrastructure](Host%E2%80%90based-network-infrastructure)
     * [Localhost resolver](Localhost-resolver)
-    * [Packet sniffing](Packet sniffing)
+    * [Packet sniffing](Packet-sniffing)
     * [Troubleshooting](Troubleshooting)
 * [MSSI-Lab](https://github.com/jhu-information-security-institute/infrastructure/wiki/MSSI-Lab)
     * [VPN client setup](VPN-client-setup)
