@@ -52,13 +52,3 @@ Use the following to confirm DNS and routing are working in our netsec-docker.is
 1. Follow the [Suricata](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/suricata/README.md) for Ubuntu instructions to install an intrusion detection system in the infrastructure VM
 1. _**This is not ready yet!!**_ Follow the [FreeIPA](https://github.com/jhu-information-security-institute/infrastructure/tree/main/networking/idmsvr/README.md) instructions to setup an identity management system in the CentOS VM
 1. _**This is not ready yet!!**_ Follow the [SELKS](https://github.com/jhu-information-security-institute/infrastructure/tree/main/networking/siemsvr/README.md) instructions to setup a security information event monitoring system in the infrastructure VM (Note, this replaces the Suricata container described above)
-
-# Troubleshooting
-* Containers should have Internet connectivity but are not configured with public domain name servers (e.g., see their `/etc/resolv.conf`).
-    * Temporarily add nameservers if you need to install something by updating `/etc/resolv.conf` within the container
-        ```
-        nameserver <IPADDRESSOFINTERNETROUTER>
-        nameserver 8.8.8.8
-        ```
-    * Make sure to revert it back afterwards; otherwise, your netsec-docker.isi.jhu.edu DNS might have issues
-* If your container build fails due to DNS not working, follow the 'Specify DNS servers for Docker' [here](https://docs.docker.com/engine/install/troubleshoot)
