@@ -10,6 +10,7 @@
 * Networking
     * [Host-based network infrastructure](Host%E2%80%90based-network-infrastructure)
     * [Localhost resolver](Localhost-resolver)
+    * [Troubleshooting](Troubleshooting)
 * [MSSI-Lab](https://github.com/jhu-information-security-institute/infrastructure/wiki/MSSI-Lab)
     * [VPN client setup](VPN-client-setup)
 * [General software](https://github.com/jhu-information-security-institute/infrastructure/wiki/General-software)
