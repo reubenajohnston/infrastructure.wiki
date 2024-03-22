@@ -60,7 +60,9 @@
 
 # Troubleshooting
 ## Docker build fails and complains about network connectivity when the network is up
-It is possible that it failed previously during a build and the network was down but it has cached at a bad state.  Run the build and add the `--no-cache` option to force starting the build from a clean state.
+* It is possible that it failed previously during a build and the network was down but it has cached at a bad state.  Run the build and add the `--no-cache` option to force starting the build from a clean state.
+* It might help to specify DNS servers for Docker, see the section entitled 'Specify DNS servers for Docker' [here](https://docs.docker.com/engine/install/troubleshoot)
+* Hints for debugging a failing build are [here](https://www.docker.com/blog/how-to-fix-and-debug-docker-containers-like-a-superhero)
 ## Systemd fails to run in a docker container when using cgroupv2
 See the discussion [here](https://serverfault.com/questions/1053187/systemd-fails-to-run-in-a-docker-container-when-using-cgroupv2-cgroupns-priva/1054414#1054414).  Around 2021, some Linux distributions began migrating to using cgroup v2.  Many of our Docker containers are setup to work with earlier versions.  The problem will manifest when attempting to run one of these older Docker container setups on a Linux distribution using cgroup v2.  Symptoms of the failed Docker run will likely include:
    ```
@@ -79,5 +81,3 @@ The root cause is that "when systemd sees a unified cgroupfs at /sys/fs/cgroup i
     * [create a container](https://docs.docker.com/engine/reference/commandline/container_create)
     * [create and start a container](https://docs.docker.com/engine/reference/commandline/container_run)
 * Documentation for [starting a container](https://docs.docker.com/engine/reference/commandline/container_start)
-* https://www.docker.com/blog/how-to-fix-and-debug-docker-containers-like-a-superhero
-* Section entitled Specify DNS servers for Docker, https://docs.docker.com/engine/install/troubleshoot
