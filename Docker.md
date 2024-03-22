@@ -64,7 +64,7 @@
 * It might help to specify DNS servers for Docker, see the section entitled 'Specify DNS servers for Docker' [here](https://docs.docker.com/engine/install/troubleshoot)
 * Hints for debugging a failing build are [here](https://www.docker.com/blog/how-to-fix-and-debug-docker-containers-like-a-superhero)
 ## Systemd fails to run in a docker container when using cgroupv2
-See the discussion [here](https://serverfault.com/questions/1053187/systemd-fails-to-run-in-a-docker-container-when-using-cgroupv2-cgroupns-priva/1054414#1054414).  Around 2021, some Linux distributions began migrating to using cgroup v2.  Many of our Docker containers are setup to work with earlier versions.  The problem will manifest when attempting to run one of these older Docker container setups on a Linux distribution using cgroup v2.  Symptoms of the failed Docker run will likely include:
+See the discussion [here](https://serverfault.com/questions/1053187/systemd-fails-to-run-in-a-docker-container-when-using-cgroupv2-cgroupns-priva/1054414#1054414).  Around 2021, some Linux distributions began migrating to using cgroup v2.  Many of our Docker containers were originally setup to work with earlier versions.  The problem will manifest when attempting to run one of these older Docker container setups on a Linux distribution using cgroup v2.  Symptoms of the failed Docker run will likely include:
    ```
    ...
    Failed to create /init.scope control group: Read-only file system
