@@ -41,3 +41,6 @@
 * Set terminator as a Favorite
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
+# Networking
+* Use nmtui to set system hostname and configure the virtual network adapters
+
