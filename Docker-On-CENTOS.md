@@ -11,6 +11,7 @@
 * Create virtual disk for Docker as outlined [here](Docker)
 * Customize storage management for Docker as outlined [here](Docker)
 * Enable the Docker daemon using `$ sudo systemctl enable docker`
+* Start it using `$ sudo systemctl start docker`
 * Test Docker was installed correctly: `$ docker run hello-world`
 * Shut the VM down, snapshot your VM, and name it "Docker install"
 # Docker usage specifics for CentOS Stream
