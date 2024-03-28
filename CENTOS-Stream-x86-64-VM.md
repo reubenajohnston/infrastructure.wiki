@@ -32,7 +32,12 @@
 * Install terminator and gparted packages
     * `$ sudo yum install terminator gparted`
 * Add user to sudo
+    * Run visudo and ensure the following line is uncommented
+    ```
+    %wheel   ALL=(ALL)       ALL
+    ```
     * `# usermod -aG wheel <USERNAME>`
+    * Reboot (to take effect)
 * Set terminator as a Favorite
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
