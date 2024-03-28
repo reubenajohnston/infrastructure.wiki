@@ -24,14 +24,15 @@
     * Set your password (use a strong password)
 * Install VMware tools as detailed [here](VMWare)
 * Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
-* As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
 * Disable screen locker and power saver settings (it's a VM, let host OS do this)
     * Settings->Privacy->Screen Lock
     * Settings->Power
 * Install the epel-release package
-    * `sudo yum install epel-release`
+    * `$ sudo yum install epel-release`
 * Install terminator and gparted packages
-    * `sudo yum install terminator gparted`
+    * `$ sudo yum install terminator gparted`
+* Add user to sudo
+    * `# usermod -aG wheel <USERNAME>`
 * Set terminator as a Favorite
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
