@@ -1,4 +1,4 @@
-# Install
+# Resolver on Kali
 ```
 $ sudo apt-get install bind9 bind9utils bind9-doc bind9-host dnsutils resolvconf
 ```
@@ -126,6 +126,106 @@ $ sudo systemctl enable named-resolvconf named
 $ sudo systemctl start named-resolvconf named
 ```
 
+# Resolver on CentOS
+* install packages:
+```
+$ sudo dnf update
+$ sudo dnf install bind bind-utils dhcp-client
+```
+* turn off the firewall: `$ sudo systemctl stop firewalld`
+* check firewall is off: `$ sudo firewall-cmd --state`
+
+contents of /etc/named.conf
+```
+//
+// named.conf
+//
+// Provided by Red Hat bind package to configure the ISC BIND named(8) DNS
+// server as a caching only nameserver (as a localhost DNS resolver only).
+//
+// See /usr/share/doc/bind*/sample/ for example named configuration files.
+//
+
+acl internals { 127.0.0.0/8; 192.168.25.0/24; };
+
+options {
+	listen-on port 53 { 127.0.0.1; };
+	// listen-on-v6 port 53 { ::1; };
+	directory 	"/var/named";
+	dump-file 	"/var/named/data/cache_dump.db";
+	statistics-file "/var/named/data/named_stats.txt";
+	memstatistics-file "/var/named/data/named_mem_stats.txt";
+	secroots-file	"/var/named/data/named.secroots";
+	recursing-file	"/var/named/data/named.recursing";
+	allow-query     { internals; };
+
+	forward only;
+	forwarders{192.168.11.2; };
+
+	/* 
+	 - If you are building an AUTHORITATIVE DNS server, do NOT enable recursion.
+	 - If you are building a RECURSIVE (caching) DNS server, you need to enable 
+	   recursion. 
+	 - If your recursive DNS server has a public IP address, you MUST enable access 
+	   control to limit queries to your legitimate users. Failing to do so will
+	   cause your server to become part of large scale DNS amplification 
+	   attacks. Implementing BCP38 within your network would greatly
+	   reduce such attack surface 
+	*/
+	recursion yes;
+	allow-recursion{ internals; };
+
+	allow-transfer { internals; };
+
+	dnssec-validation no;
+
+	managed-keys-directory "/var/named/dynamic";
+	geoip-directory "/usr/share/GeoIP";
+
+	pid-file "/run/named/named.pid";
+	session-keyfile "/run/named/session.key";
+
+	/* https://fedoraproject.org/wiki/Changes/CryptoPolicy */
+	include "/etc/crypto-policies/back-ends/bind.config";
+};
+
+logging {
+        channel default_debug {
+                file "data/named.run";
+                severity dynamic;
+        };
+};
+
+zone "." IN {
+	type hint;
+	file "named.ca";
+};
+
+zone "netsec-docker.isi.jhu.edu" {
+  type forward;
+  forward only;
+  forwarders { 192.168.25.10; };         # ns private IP address - secondary
+};
+
+include "/etc/named.rfc1912.zones";
+include "/etc/named.root.key";
+```
+Update contents of /etc/NetworkManager/NetworkManager.conf should have (disabling NetworkManager control of /etc/resolv.conf):
+```
+[main]
+#plugins=keyfile,ifcfg-rh
+dns=none
+```
+Update contents of /etc/resolv.conf:
+```
+search localdomain
+nameserver 127.0.0.1
+```
+Enable and start named:
+```
+systemctl enable named
+systemctl start named
+```
 
 # Useful links
 * https://www.linuxbabe.com/debian/dns-resolver-debian-10-buster-bind9
@@ -135,3 +235,4 @@ $ sudo systemctl start named-resolvconf named
 * https://wiki.debian.org/Bind9
 * https://netbeez.net/blog/linux-how-to-resolve-a-host-and-test-dns-servers/
 * https://linuxconfig.org/how-to-view-and-clear-bind-dns-server-s-cache-on-linux
+* https://www.linuxbabe.com/redhat/bind-9-dns-resolver-centos-8
