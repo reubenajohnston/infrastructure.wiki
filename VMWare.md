@@ -94,4 +94,3 @@
     keyboard.allowBothIRQs = FALSE
     keyboard.vusb.enable = TRUE
     ```
-* Problem above has reoccurred.  Found another post that suggested disabling host graphics card on systems that have two (e.g., my work laptop).  I have disabled the host graphics card and will see if the VM freezing issue reoccurs.
