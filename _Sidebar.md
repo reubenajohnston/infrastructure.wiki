@@ -9,7 +9,7 @@
     * [Portainer](Portainer)
 * Networking
     * [Host-based network infrastructure](Host%E2%80%90based-network-infrastructure)
-    * [Netsec network infrastructure](Netsec%E2%80%90based-network-infrastructure)
+    * [Netsec network infrastructure](Netsec-network-infrastructure)
     * [Localhost resolver](Localhost-resolver)
     * [Packet sniffing](Packet-sniffing)
     * [Troubleshooting](Troubleshooting)
