@@ -32,7 +32,7 @@
 * Install terminator and gparted packages
     * `$ sudo yum install terminator gparted`
 * Add user to sudo
-    * Run visudo and ensure the following line is uncommented
+    * Run visudo and ensure the following line is uncommented (should appear exactly as below, with prefix `%`)
     ```
     %wheel   ALL=(ALL)       ALL
     ```
