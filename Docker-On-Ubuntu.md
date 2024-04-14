@@ -24,4 +24,6 @@
 * Shut the VM down, snapshot your VM, and name it "Docker install"
 # Docker usage specifics for Ubuntu
 * Create a default Ubuntu container
-    * Pull a default docker container for Ubuntu using `$ docker pull ubuntu:20.04`
+    * Pull a default docker container for Ubuntu using `$ docker pull ubuntu:22.04`
+* Run it using `$ docker run -it ubuntu:22.04 bash`
+  
