@@ -1,0 +1,34 @@
+# Prerequisites
+* Transfer your instructor provided *.pub public and *.key private key files into the host that will connect as a Wireguard client
+# Kali
+1. Install wireguard package using: `$ sudo apt-get install wireguard`
+1. Once you have your credentials, setup VPN client in Kali
+    * Create the environment variables that the script below will use by replacing <PATH_TO_USERNAME_KEY_FILE> and <PATH_TO_USERNAME_PUBLIC_KEY_FILE> with the paths to your *.pub public and *.key private key files
+    ```
+    KEY=$(cat <PATH_TO_USERNAME_KEY_FILE>)
+    PUBKEY=$(cat <PATH_TO_USERNAME_PUBLIC_KEY_FILE>)
+    export IPADDR="172.16.1.2/32"
+    ```
+    * Run the script below as root as it will create the `/etc/wireguard/wg0.conf` file
+    ```
+    # umask u=rwx,go= && cat > /etc/wireguard/wg0.conf << EOF
+    [Interface]
+    Address = $IPADDR
+    ListenPort = 51820
+    PrivateKey = $KEY
+    DNS = 172.16.0.10
+    SaveConfig = false
+
+    [Peer]
+    PublicKey = $PUBKEY
+    AllowedIPs = 128.220.249.5:51820
+    AllowedIPs = 0.0.0.0/0
+    PersistentKeepalive = 25
+    EOF
+    ```
+1. Bring the VPN up and down using the corresponding commands below:
+    ```
+    $ sudo wg-quick up wg0
+    $ sudo wg-quick down wg0
+    ```
+1. If DNS is not passing through to 172.16.0.10, you can use `/etc/hosts` to manually create FQDN entries for `*.netsec.isi.jhu.edu` hosts that you will use frequently
