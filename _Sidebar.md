@@ -8,11 +8,13 @@
     * [Docker On CENTOS Stream](Docker-On-CENTOS)
     * [Portainer](Portainer)
 * Networking
-    * [Host-based network infrastructure](Host%E2%80%90based-network-infrastructure)
-    * [Netsec network infrastructure](Netsec-network-infrastructure)
     * [Localhost resolver](Localhost-resolver)
     * [Packet sniffing](Packet-sniffing)
     * [Troubleshooting](Troubleshooting)
-* [MSSI-Lab](https://github.com/jhu-information-security-institute/infrastructure/wiki/MSSI-Lab)
+* Networks
+    * [Host-based network infrastructure](Host%E2%80%90based-network-infrastructure)
+    * [NETSEC network infrastructure](NETSEC-network-infrastructure)
+    * [NETSEC VPN client setup](NETSEC-VPN-client-setup)
+    * [MSSI-Lab](https://github.com/jhu-information-security-institute/infrastructure/wiki/MSSI-Lab)
     * [MSSI VPN client setup](MSSI-VPN-client-setup)
 * [General software](https://github.com/jhu-information-security-institute/infrastructure/wiki/General-software)
