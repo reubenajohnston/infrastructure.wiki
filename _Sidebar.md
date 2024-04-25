@@ -14,5 +14,5 @@
     * [Packet sniffing](Packet-sniffing)
     * [Troubleshooting](Troubleshooting)
 * [MSSI-Lab](https://github.com/jhu-information-security-institute/infrastructure/wiki/MSSI-Lab)
-    * [VPN client setup](VPN-client-setup)
+    * [MSSI VPN client setup](MSSI-VPN-client-setup)
 * [General software](https://github.com/jhu-information-security-institute/infrastructure/wiki/General-software)
