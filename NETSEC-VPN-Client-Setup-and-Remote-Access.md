@@ -1,5 +1,6 @@
 # Prerequisites
 * Transfer your instructor provided *.pub public and *.key private key files into the host that will connect as a Wireguard client
+* Instructor will provide your username and temporary password for remote host access 
 # Kali
 1. Install wireguard package using: `$ sudo apt-get install wireguard`
 1. Once you have your credentials, setup VPN client in Kali
@@ -32,3 +33,7 @@
     $ sudo wg-quick down wg0
     ```
 1. If DNS is not passing through to 172.16.0.10, you can use `/etc/hosts` to manually create FQDN entries for `*.netsec.isi.jhu.edu` hosts that you will use frequently
+
+# Remote Access
+1. Connect to the NETSEC VPN
+1. Remotely log in to one of the NETSEC hosts via ssh with your username and temporary password.  When prompted to change it, provide a new password that will be used for all subsequent logins
