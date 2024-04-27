@@ -36,4 +36,4 @@
 
 # Remote Access
 1. Connect to the NETSEC VPN
-1. Remotely log in to one of the NETSEC hosts via ssh with your username and temporary password.  When prompted to change it, provide a new password that will be used for all subsequent logins
+1. Remotely log in to one of the NETSEC hosts (e.g., `attack2`) via ssh with your username and temporary password.  When prompted to change it, provide a new password that will be used for all subsequent logins
