@@ -15,7 +15,7 @@
     * [Host-based network infrastructure](Host%E2%80%90based-network-infrastructure)
     * NETSEC
         * [NETSEC network infrastructure](NETSEC-network-infrastructure)
-        * [NETSEC VPN client setup](NETSEC-VPN-client-setup)
+        * [NETSEC VPN client setup and remote access](NETSEC-VPN-Client-Setup-and-Remote-Access)
     * MSSI
         * [MSSI-Lab](https://github.com/jhu-information-security-institute/infrastructure/wiki/MSSI-Lab)
         * [MSSI VPN client setup](MSSI-VPN-client-setup)
