@@ -22,7 +22,7 @@
 
     [Peer]
     PublicKey = $PUBKEY
-    AllowedIPs = 128.220.249.5:51820
+    Endpoint = 128.220.249.5:51820
     AllowedIPs = 0.0.0.0/0
     PersistentKeepalive = 25
     EOF
