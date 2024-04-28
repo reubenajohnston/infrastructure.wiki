@@ -1,13 +1,13 @@
 # Prerequisites
 * Transfer your instructor provided *.pub public and *.key private key files into the host that will connect as a Wireguard client
-* Instructor will provide your peer ip address, username, and temporary password for remote host access 
+* Instructor will provide your peer ip address, username, temporary password, and server public key for remote host access 
 # Kali
 1. Install wireguard package using: `$ sudo apt-get install wireguard`
 1. Once you have your credentials, setup VPN client in Kali
-    * Create the environment variables that the script below will use by replacing <PATH_TO_USERNAME_KEY_FILE> and <PATH_TO_USERNAME_PUBLIC_KEY_FILE> with the paths to your *.pub public and *.key private key files and use the IP address the instructor provided for XYZ
+    * Create the environment variables that the script below will use by replacing <PATH_TO_USERNAME_KEY_FILE> and <PATH_TO_USERNAME_PUBLIC_KEY_FILE> with the paths to server's *.pub public and client's *.key private key files, and use the IP address the instructor provided for XYZ
     ```
-    KEY=$(cat <PATH_TO_USERNAME_KEY_FILE>)
-    PUBKEY=$(cat <PATH_TO_SHIKRA_PUBLIC_KEY_FILE>)
+    CLIENTKEY=$(cat <PATH_TO_USERNAME_KEY_FILE>)
+    SERVERPUBKEY=$(cat <PATH_TO_SHIKRA_PUBLIC_KEY_FILE>)
     export IPADDR="172.16.1.XYZ/32"
     ```
     * Run the script below as root as it will create the `/etc/wireguard/wg0.conf` file
@@ -15,10 +15,10 @@
     # umask u=rwx,go= && cat > /etc/wireguard/wg0.conf << EOF
     [Interface]
     Address = $IPADDR
-    PrivateKey = $KEY
+    PrivateKey = $CLIENTKEY
 
     [Peer]
-    PublicKey = $PUBKEY
+    PublicKey = $SERVERPUBKEY
     Endpoint = 128.220.249.5:51820
     AllowedIPs = 0.0.0.0/0
     PersistentKeepalive = 25
