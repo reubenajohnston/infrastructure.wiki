@@ -15,9 +15,7 @@
     # umask u=rwx,go= && cat > /etc/wireguard/wg0.conf << EOF
     [Interface]
     Address = $IPADDR
-    ListenPort = 51820
     PrivateKey = $KEY
-    DNS = 172.16.0.10
     SaveConfig = false
 
     [Peer]
