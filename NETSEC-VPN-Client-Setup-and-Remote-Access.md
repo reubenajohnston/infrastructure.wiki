@@ -16,7 +16,6 @@
     [Interface]
     Address = $IPADDR
     PrivateKey = $KEY
-    SaveConfig = false
 
     [Peer]
     PublicKey = $PUBKEY
