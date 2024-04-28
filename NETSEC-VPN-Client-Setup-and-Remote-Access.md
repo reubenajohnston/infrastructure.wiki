@@ -7,7 +7,7 @@
     * Create the environment variables that the script below will use by replacing <PATH_TO_USERNAME_KEY_FILE> and <PATH_TO_USERNAME_PUBLIC_KEY_FILE> with the paths to your *.pub public and *.key private key files and use the IP address the instructor provided for XYZ
     ```
     KEY=$(cat <PATH_TO_USERNAME_KEY_FILE>)
-    PUBKEY=$(cat <PATH_TO_USERNAME_PUBLIC_KEY_FILE>)
+    PUBKEY=$(cat <PATH_TO_SHIKRA_PUBLIC_KEY_FILE>)
     export IPADDR="172.16.1.XYZ/32"
     ```
     * Run the script below as root as it will create the `/etc/wireguard/wg0.conf` file
