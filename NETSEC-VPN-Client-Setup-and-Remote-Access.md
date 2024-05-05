@@ -33,4 +33,4 @@
 
 # Remote Access
 1. Connect to the NETSEC VPN
-1. Remotely log in to one of the NETSEC hosts (e.g., `attack2`) via ssh with your username and temporary password.  When prompted to change it, provide a new password that will be used for all subsequent logins
+1. Remotely log in to one of the NETSEC hosts (e.g., `attack2`) via ssh with your username and temporary password.  When prompted to change it, provide a new password that will be used for all subsequent logins.  Please make sure to use: `$ ssh attack2.netsec.isi.jhu.edu` and do not use `$ ssh <USERNAME>@attack2.netsec.isi.jhu.edu` on the first login.  If you do, it tries to login with a local <username> account that will not exist.
