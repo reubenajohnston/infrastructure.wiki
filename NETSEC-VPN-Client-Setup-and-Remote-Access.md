@@ -35,6 +35,6 @@
 * Connect to the NETSEC VPN
 * Remotely log in to one of the NETSEC hosts (e.g., `attack2`) via ssh with your username and temporary password.  When prompted to change it, provide a new password that will be used for all subsequent logins.  Please make sure to use: `$ ssh attack2.netsec.isi.jhu.edu` and do not use `$ ssh <USERNAME>@attack2.netsec.isi.jhu.edu` on the first login.  If you do, it tries to login with a local <username> account that will not exist.
 * For IP addresses to resolve, you need to make entries for individual hosts on netsec.isi.jhu.edu in `/etc/hosts` from your local VM or setup a localhost resolver (see [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/Localhost-resolver)).
-* From your VM, run `$ xhost +local`
+* From your VM, run `$ xhost +localhost`
 * SSH into the desired system using the `-X` option for X11 forwarding.  E.g., `$ ssh -X ctf1.netsec.isi.jhu.edu`.  If you did not setup DNS, you will have to use the actual IP address for the host.
 * From the remote SSH session, invoke the application that you would like to run locally with X11 forwarding (e.g., wireshark), and you should have the application open locally on your system via X11
