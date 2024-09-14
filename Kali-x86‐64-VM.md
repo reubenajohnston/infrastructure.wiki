@@ -53,6 +53,7 @@
 * Add a user with: `# useradd -m <USERNAME>`
 * Make sure to set its password with `# passwd <USERNAME>`
 * Set groups with: `# usermod -aG sudo,docker,wireshark <USERNAME>`
+* Change default shell to bash (run as your user): `$ chsh -s /bin/bash`
 
 # Useful websites
 * https://www.kali.org/news/official-kali-linux-docker-images/
