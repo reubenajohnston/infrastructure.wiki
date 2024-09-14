@@ -50,6 +50,9 @@
 
 # Notes
 * Useful tool to customize applications menu and make shortcuts from terminal commands - `$ sudo apt-get install alacarte`
+* Add a user with: `# useradd -m <USERNAME>`
+* Make sure to set its password with `# passwd <USERNAME>`
+* Set groups with: `# usermod -aG sudo,docker,wireshark <USERNAME>`
 
 # Useful websites
 * https://www.kali.org/news/official-kali-linux-docker-images/
