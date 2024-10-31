@@ -18,8 +18,7 @@
         echo "Error: requires running as root"
         exit
     fi
-    openvpn --config /home/$SUDO_USER/meerkat-UDP4-1194/meerkat-UDP4-1194.ovpn --auth-user-pass /home/$SUDO_USER/meerkat-UDP4-1194/meerkat-UDP4-1194.cred 
---tls-auth /home/$SUDO_USER/meerkat-UDP4-1194/meerkat-UDP4-1194-tls.key --ca /home/$SUDO_USER/meerkat-UDP4-1194/meerkat-UDP4-1194-ca.crt
+    openvpn --config /home/$SUDO_USER/meerkat-UDP4-1194/meerkat-UDP4-1194.ovpn --auth-user-pass /home/$SUDO_USER/meerkat-UDP4-1194/meerkat-UDP4-1194.cred --tls-auth /home/$SUDO_USER/meerkat-UDP4-1194/meerkat-UDP4-1194-tls.key --ca /home/$SUDO_USER/meerkat-UDP4-1194/meerkat-UDP4-1194-ca.crt
     ```
     * make it executable via: `$ chmod +x ~/startvpn.sh`
     * run it from a terminal as sudo to start the vpn client
