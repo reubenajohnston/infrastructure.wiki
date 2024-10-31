@@ -1,6 +1,6 @@
 Useful information related to the MSSI-Lab
 * [Accounts](https://wiki.isi.jhu.edu/index.php/MSSI_Accounts)
-* [VPN client setup](VPN-client-setup)
+* [VPN client setup](MSSI-VPN-client-setup)
 * [Wifi access](https://wiki.isi.jhu.edu/index.php/WiFi)
 * Shared NTFS folder: `\\sitatunga.mssi-lab.isi.jhu.edu\Shared`
     * To mount above share from Linux
