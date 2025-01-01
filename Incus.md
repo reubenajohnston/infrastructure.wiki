@@ -10,11 +10,11 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
     sudo apt-get install -y ubuntu-desktop 
     sudo reboot
     ```
-1. Install incus (https://linuxcontainers.org/incus/docs/main/installing/):
+1. Install incus:
     ```bash
     sudo apt-get install incus qemu-system incus-tools
     ```
-1. Setup incus (https://linuxcontainers.org/incus/docs/main/tutorial/first_steps/):
+1. Setup incus:
     ```bash
     sudo adduser <USERNAME> incus-admin
     newgrp incus-admin
@@ -37,11 +37,11 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
         Would you like stale cached images to be updated automatically? (yes/no) [default=yes]: no
         Would you like a YAML "init" preseed to be printed? (yes/no) [default=no]:
         ```
-1. Create a profile settings file with the content below:
+1. Create a profile settings file named `x11kali.txt` with the content below:
     ```
     # LXD profile to enable graphics support for Kali containers
     #
-    # Source: https://blog.simos.info/how-to-run-graphics-x11-applications-in-the-kali-lxd-container/
+    # Source: https://blog.simos.info/how-to-run-graphics-x11-applications-in-the-kali-lxd-container
 
     config:
       environment.DISPLAY: :0
@@ -64,8 +64,25 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
     name: x11kali
     used_by: []
     ```
-1. Create a profile
+1. Create an incus profile `x11kali`
     ```bash
     incus profile create x11kali
     cat x11kali.txt | incus profile edit x11kali
     ```
+1. Launch an instance of the Kali image
+    ```bash
+    incus launch images:kali/current/amd64 xkali --profile default --profile x11kali
+    ```
+1. Create a `kali` user in the instance with `sudo` privileges and setup its `.bashrc` for X11:
+    ```bash
+    incus exec xkali -- adduser kali
+    incus exec xkali -- usermod -aG sudo kali
+    incus exec xkali -- echo "export DISPLAY=:0" >> /home/kali/.bashrc
+    ```
+
+
+## Useful links
+* https://www.kali.org/docs/containers/kalilinux-lxc-images/#gui-kali-lxd-container-on-ubuntu-host
+* https://blog.simos.info/how-to-run-graphics-x11-applications-in-the-kali-lxd-container
+* https://linuxcontainers.org/incus/docs/main/installing
+* https://linuxcontainers.org/incus/docs/main/tutorial/first_steps
