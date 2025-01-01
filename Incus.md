@@ -1,4 +1,5 @@
 # Notes for running Images in Incus
+**Important**: Apparently, there is some discourse between Canonical (LXD) and Incus.  Kali images are only supported now by Incus and are not available to LXD.
 ## Kali image on Ubuntu host
 Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` is an unused disk on your Unbuntu server.
 1. Update Ubuntu: 
@@ -87,7 +88,7 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
     ```bash
     incus console xkali
     ```
-1. Install test X11 application and test X11:
+1. Install test X11 application in the instance and test X11:
     ```bash
     sudo apt-get install x11-apps
     xeyes
