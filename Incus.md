@@ -79,7 +79,19 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
     incus exec xkali -- usermod -aG sudo kali
     incus exec xkali -- echo "export DISPLAY=:0" >> /home/kali/.bashrc
     ```
-
+1. Todo (update with proper mcookie X11 authentication), Disable X11 authentication for localhost:
+    ```bash
+    xhost +
+    ```
+1. Start a console with the instance (you can exit it with 'ctrl-a' and then 'q'):
+    ```bash
+    incus console xkali
+    ```
+1. Install test X11 application and test X11:
+    ```bash
+    sudo apt-get install x11-apps
+    xeyes
+    ```
 
 ## Useful links
 * https://www.kali.org/docs/containers/kalilinux-lxc-images/#gui-kali-lxd-container-on-ubuntu-host
