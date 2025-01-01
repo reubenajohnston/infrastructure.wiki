@@ -20,7 +20,7 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
     newgrp incus-admin
     incus admin init
     ```
-    You will see something like the following:
+    * Here are example prompts for the `incus admin init` step:
         ```
         Would you like to use clustering? (yes/no) [default=no]:
         Do you want to configure a new storage pool? (yes/no) [default=yes]:
@@ -37,3 +37,35 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
         Would you like stale cached images to be updated automatically? (yes/no) [default=yes]: no
         Would you like a YAML "init" preseed to be printed? (yes/no) [default=no]:
         ```
+1. Create a profile settings file with the content below:
+    ```
+    # LXD profile to enable graphics support for Kali containers
+    #
+    # Source: https://blog.simos.info/how-to-run-graphics-x11-applications-in-the-kali-lxd-container/
+
+    config:
+      environment.DISPLAY: :0
+      user.user-data: |
+        runcmd:
+          - sed -i '$ a\DISPLAY=:0' /root/.bashrc
+          - sed -i '$ a\DISPLAY=:0' /home/kali/.bashrc
+        packages:
+          - x11-apps
+          - mesa-utils
+    description: X11 LXD profile
+    devices:
+      X0:
+        bind: container
+        connect: unix:@/tmp/.X11-unix/X1
+        listen: unix:@/tmp/.X11-unix/X0
+        security.gid: "1000"
+        security.uid: "1000"
+        type: proxy
+    name: x11kali
+    used_by: []
+    ```
+1. Create a profile
+    ```bash
+    incus profile create x11kali
+    cat x11kali.txt | incus profile edit x11kali
+    ```
