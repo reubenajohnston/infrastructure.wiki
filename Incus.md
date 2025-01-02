@@ -1,7 +1,7 @@
 # Notes for running Images in Incus
 **Important**: Apparently, there is some discourse between Canonical (LXD) and Incus.  Kali images are only supported now by Incus and are not available to LXD.
 ## Kali image on Ubuntu host
-Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` is an unused disk on your Unbuntu server.
+Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` is an unused disk on your Unbuntu server that can be used for the Incus storage pool.
 1. Update Ubuntu: 
     ```bash
     sudo apt-get update
