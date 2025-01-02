@@ -93,6 +93,7 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
     sudo apt-get install x11-apps
     xeyes
     ```
+    ![image](https://github.com/user-attachments/assets/18ec08cc-24d7-4237-9179-052d2ce67772)
 
 ## Useful links
 * https://www.kali.org/docs/containers/kalilinux-lxc-images/#gui-kali-lxd-container-on-ubuntu-host
