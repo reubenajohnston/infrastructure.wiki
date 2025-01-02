@@ -2,20 +2,20 @@
 **Important**: Apparently, there is some discourse between Canonical (LXD) and Incus.  Kali images are only supported now by Incus and are not available to LXD.
 ## Kali image (w/X11) on Ubuntu host
 Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` is an unused disk on your Unbuntu server that can be used for the Incus storage pool.
-1. Update Ubuntu: 
+1. (host) Update Ubuntu: 
     ```bash
     sudo apt-get update
     ```
-1. Install the display manager and graphical environment:
+1. (host) Install the display manager and graphical environment:
     ```bash
     sudo apt-get install -y ubuntu-desktop 
     sudo reboot
     ```
-1. Install incus:
+1. (host) Install incus:
     ```bash
     sudo apt-get install incus qemu-system incus-tools
     ```
-1. Setup incus:
+1. (host) Setup incus:
     ```bash
     sudo adduser <USERNAME> incus-admin
     newgrp incus-admin
@@ -38,7 +38,7 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
         Would you like stale cached images to be updated automatically? (yes/no) [default=yes]: no
         Would you like a YAML "init" preseed to be printed? (yes/no) [default=no]:
         ```
-1. Create a profile settings file named `x11kali.txt` with the content below:
+1. (host) Create a profile settings file named `x11kali.txt` with the content below:
     ```
     # LXD profile to enable graphics support for Kali containers
     #
@@ -65,30 +65,30 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
     name: x11kali
     used_by: []
     ```
-1. Create an incus profile `x11kali`
+1. (host) Create an incus profile `x11kali`
     ```bash
     incus profile create x11kali
     cat x11kali.txt | incus profile edit x11kali
     ```
-1. Launch an instance of the Kali image
+1. (host) Launch an instance of the Kali image
     ```bash
     incus launch images:kali/current/amd64 xkali --profile default --profile x11kali
     ```
-1. Create a `kali` user in the instance with `sudo` privileges and setup its `.bashrc` for X11:
+1. (host) Create a `kali` user in the instance with `sudo` privileges and setup its `.bashrc` for X11:
     ```bash
     incus exec xkali -- adduser kali
     incus exec xkali -- usermod -aG sudo kali
     incus exec xkali -- echo "export DISPLAY=:0" >> /home/kali/.bashrc
     ```
-1. Todo (update with proper mcookie X11 authentication), Disable X11 authentication for localhost:
+1. (host) Todo (update with proper mcookie X11 authentication), Disable X11 authentication for localhost:
     ```bash
     xhost +
     ```
-1. Start a console with the instance (you can exit it with 'ctrl-a' and then 'q'):
+1. (host) Start a console with the instance (you can exit it with 'ctrl-a' and then 'q'):
     ```bash
     incus console xkali
     ```
-1. Install test X11 application in the instance and test X11:
+1. (instance) Install test X11 application (first step might not be needed if packages specified by `x11kali.txt` were installed earlier, need to confirm) in the instance and test X11:
     ```bash
     sudo apt-get install x11-apps
     xeyes
