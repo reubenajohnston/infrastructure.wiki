@@ -1,5 +1,6 @@
 # Install Docker on Ubuntu server x86-64
 * See [here](https://docs.docker.com/engine/install/ubuntu) for more information
+* Create virtual disk for Docker as outlined [here](Docker)
 * Install dependencies using `$ sudo apt-get install ca-certificates curl`
 * Add Docker’s official GPG key: 
     ```
@@ -17,7 +18,6 @@
 * Update APT using `$ sudo apt-get update`
 * Install Docker packages using `$ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
 * Enable permissions for your user (requires logout or reboot): `# usermod -aG docker <USERNAME>`
-* Create virtual disk for Docker as outlined [here](Docker)
 * Customize storage management for Docker as outlined [here](Docker)
 * Enable the Docker daemon using `$ sudo systemctl enable docker`
 * Test Docker was installed correctly: `$ docker run hello-world`
