@@ -22,7 +22,7 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
     newgrp incus-admin
     incus admin init
     ```
-    * Here are example prompts for the `incus admin init` step:
+    * Here are example prompts for the `incus admin init` step (you will want to specify the appropriate device for the disk you created above; e.g., /dev/sdb):
         ```
         Would you like to use clustering? (yes/no) [default=no]:
         Do you want to configure a new storage pool? (yes/no) [default=yes]:
