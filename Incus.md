@@ -95,6 +95,16 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
     ```
     ![image](https://github.com/user-attachments/assets/18ec08cc-24d7-4237-9179-052d2ce67772)
 
+## Setup virtual hard disk for Incus
+* Create the device:
+    * VM->Settings, Add new device
+    * Specify Hard Disk and select next
+    * Specify SCSI and select next
+    * Specify Create a new virtual disk and select next
+    * Specify the size (I typically use 30GB) and keep the virtual disk as a single file, then select next
+    * Name the disk file <OS> <VER>-Incus and save it in the same directory as your VM (e.g., Kali 2020.3-incus) and select finish
+    * Reboot the VM
+
 ## Useful links
 * https://www.kali.org/docs/containers/kalilinux-lxc-images/#gui-kali-lxd-container-on-ubuntu-host
 * https://blog.simos.info/how-to-run-graphics-x11-applications-in-the-kali-lxd-container
