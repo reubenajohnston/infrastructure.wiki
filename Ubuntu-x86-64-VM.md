@@ -41,7 +41,7 @@
 * As `su`, run an update
     * `# apt-get update`
 * Disable screen locker and power saver settings (it's a VM, let host OS do this)
-    * Settings->Privacy->Screen
+    * Settings->XFCE Screensaver
         * Disable Blank Screen and Lock Screen features
     * Settings->Power Manager
         * Disable Screen Blank
