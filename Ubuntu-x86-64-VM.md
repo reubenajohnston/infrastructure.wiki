@@ -33,6 +33,7 @@
     $ sudo apt-get install xubuntu-desktop
     ```
     * Disable NetworkManager (it is installed by the desktop install above) using: `$ sudo systemctl disable NetworkManager`
+* Reboot
 * Run gnome-tweaks and enable Maximize/minimize buttons in Window Titlebars section
 * Install VMware tools as detailed [here](VMWare)
 * Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
