@@ -30,7 +30,7 @@
 * Install a minimal desktop (make sure to select lightdm when prompted)
     ```
     $ sudo apt-get install terminator net-tools inetutils-traceroute gnome-tweaks -y
-    $ sudo install xubuntu-desktop
+    $ sudo apt-get install xubuntu-desktop
     ```
     * Disable NetworkManager (it is installed by the desktop install above) using: `$ sudo systemctl disable NetworkManager`
 * Run gnome-tweaks and enable Maximize/minimize buttons in Window Titlebars section
