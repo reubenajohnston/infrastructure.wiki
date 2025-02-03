@@ -7,7 +7,7 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
     ```bash
     sudo apt-get update
     ```
-1. (host) Install the display manager and graphical environment:
+1. (host) If you have not installed the display manager and graphical environment yet, then install the display manager and graphical environment:
     ```bash
     sudo apt-get install -y ubuntu-desktop 
     sudo reboot
