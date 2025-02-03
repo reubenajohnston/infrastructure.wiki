@@ -1,6 +1,6 @@
 # Notes for running Images in Incus
 **Important**: Apparently, there is some discourse between Canonical (LXD) and Incus.  Kali images are only supported now by Incus and are not available to LXD.
-## Kali image (w/X11) on Ubuntu host
+## Incus on Ubuntu host
 Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` is an unused disk on your Unbuntu server that can be used for the Incus storage pool.
 1. Create a new hard disk device as described below (e.g., /dev/sdb)
 1. (host) Update Ubuntu: 
@@ -39,6 +39,7 @@ Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` i
         Would you like stale cached images to be updated automatically? (yes/no) [default=yes]: no
         Would you like a YAML "init" preseed to be printed? (yes/no) [default=no]:
         ```
+## Kali image (w/X11) in Incus
 1. (host) Create a profile settings file named `x11kali.txt` with the content below:
     ```
     # LXD profile to enable graphics support for Kali containers
