@@ -1,16 +1,11 @@
 # Notes for running Images in Incus
 **Important**: Apparently, there is some discourse between Canonical (LXD) and Incus.  Kali images are only supported now by Incus and are not available to LXD.
 ## Incus on Ubuntu host
-Instructions for starting from a clean Ubuntu server.  Assumes that `/dev/sdb` is an unused disk on your Unbuntu server that can be used for the Incus storage pool.
+Instructions for starting from our Ubuntu server VM.  Assumes that `/dev/sdb` is an unused disk on your Unbuntu server that can be used for the Incus storage pool.
 1. Create a new hard disk device as described below in 'Setup virtual hard disk for Incus' (e.g., /dev/sdb)
 1. (host) Update Ubuntu: 
     ```bash
     sudo apt-get update
-    ```
-1. (host) If you have not installed the display manager and graphical environment yet, then install the display manager and graphical environment:
-    ```bash
-    sudo apt-get install -y ubuntu-desktop 
-    sudo reboot
     ```
 1. (host) Install incus:
     ```bash
