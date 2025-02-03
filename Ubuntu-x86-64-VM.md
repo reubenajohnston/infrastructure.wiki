@@ -27,12 +27,10 @@
 * Snapshot your VM, and name it "Clean install, no setup"
 * Boot the Ubuntu Server VM
 * Update the VM using `$ sudo apt-get update`
-* Install terminator package (so you have a usable terminal after you install the minimal desktop below)
-    * `sudo apt-get install terminator`
 * Install a minimal desktop (make sure to select lightdm when prompted)
     ```
-    $ sudo apt-get install tasksel net-tools inetutils-traceroute gnome-tweaks -y
-    $ sudo tasksel install xubuntu-desktop
+    $ sudo apt-get install terminator net-tools inetutils-traceroute gnome-tweaks -y
+    $ sudo install xubuntu-desktop
     ```
     * Disable NetworkManager (it is installed by the desktop install above) using: `$ sudo systemctl disable NetworkManager`
 * Run gnome-tweaks and enable Maximize/minimize buttons in Window Titlebars section
