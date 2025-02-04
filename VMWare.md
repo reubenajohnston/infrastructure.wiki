@@ -40,18 +40,6 @@
 * Select finish
 * Put a description in the created VM (e.g., VM for JHU NwSec)
 # Install VMWare tools
-* Additional notes are within either the `Installing and Upgrading VMware Tools` section of Workstation or the `Installing and Using VMware Tools` section of Fusion user guide linked above
-* Mount the linux *.iso that is in your VMWare installation folder
-    * On Kali, `$ cp /media/cdrom0/VMwareTools-*.tar.gz /tmp/.`
-    * On Ubuntu, 
-        ```
-        $ cp /media/<USER>/VMware\ Tools/VMwareTools-*.tar.gz /tmp/.
-        $ cd /tmp
-        $ tar -xzvf VMwareTools-*.tar.gz
-        $ cd vmware-tools-distrib
-        $ sudo ./vmware-install.pl
-        ```
-        * Make sure that you specify yes when asked to overwrite /usr/bin/vmware-hgfsclient, /sbin/mount.vmhgfs, and /usr/bin/vmhgfs-fuse
 * Install the packages using `$ sudo apt-get install open-vm-tools open-vm-tools-desktop`
 * Reboot the VM (now you can copy/paste from your host into the VM guest)
 # Create a shared folder between the host and the VM for file transfers
