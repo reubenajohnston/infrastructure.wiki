@@ -1,3 +1,4 @@
+# **Important**: This use case isn't working well.  We will not use it for now.
 # Notes for running Images in Incus
 **Important**: Apparently, there is some discourse between Canonical (LXD) and Incus.  Kali images are only supported now by Incus and are not available to LXD.
 ## Incus on Ubuntu host
