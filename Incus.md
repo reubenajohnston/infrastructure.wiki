@@ -108,3 +108,4 @@ Instructions for starting from our Ubuntu server VM.  Assumes that `/dev/sdb` is
 * https://blog.simos.info/how-to-run-graphics-x11-applications-in-the-kali-lxd-container
 * https://linuxcontainers.org/incus/docs/main/installing
 * https://linuxcontainers.org/incus/docs/main/tutorial/first_steps
+* https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html
