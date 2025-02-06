@@ -27,15 +27,18 @@
 * Snapshot your VM, and name it "Clean install, no setup"
 * Boot the Ubuntu Server VM
 * Update the VM using `$ sudo apt-get update`
-* Install a minimal desktop (make sure to select lightdm when prompted)
+* Install VMware tools as detailed [here](VMWare)
+* Install a minimal desktop
     ```
-    $ sudo apt-get install terminator net-tools inetutils-traceroute gnome-tweaks -y
     $ sudo apt-get install ubuntu-desktop
     ```
     * Disable NetworkManager (it is installed by the desktop install above) using: `$ sudo systemctl disable NetworkManager`
 * Reboot
+* Install some useful packages
+    ```
+    $ sudo apt-get install terminator net-tools inetutils-traceroute gnome-tweaks -y
+    ```
 * Run gnome-tweaks and enable Maximize/minimize buttons in Window Titlebars section
-* Install VMware tools as detailed [here](VMWare)
 * Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
 * As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
 * As `su`, run an update
