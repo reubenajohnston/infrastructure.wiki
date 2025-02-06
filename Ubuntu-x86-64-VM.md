@@ -32,7 +32,7 @@
     ```
     $ sudo apt-get install ubuntu-desktop
     ```
-    * Disable NetworkManager (it is installed by the desktop install above) using: `$ sudo systemctl disable NetworkManager`
+* Disable NetworkManager (it is installed by the desktop install above) using: `$ sudo systemctl disable NetworkManager`
 * Reboot
 * Install some useful packages
     ```
