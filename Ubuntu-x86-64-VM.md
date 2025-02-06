@@ -43,11 +43,10 @@
 * As `su`, run an update
     * `# apt-get update`
 * Disable screen locker and power saver settings (it's a VM, let host OS do this)
-    * Settings->XFCE Screensaver
-        * Disable Blank Screen and Lock Screen features
-    * Settings->Power Manager
+    * Settings->Power->Power Saving
         * Disable Screen Blank
-        * Disable Automatic Suspend
+    * Settings->Privacy and Security->Screen Lock
+        * Disable Automatic Screen Lock
 * Install gparted packages
     * `sudo apt-get install gparted`
 * Set terminator as a Favorite
