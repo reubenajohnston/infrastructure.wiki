@@ -54,9 +54,11 @@
     * Copy contents from original into new folder: `# cp -rf /var/lib/docker-backup/* /var/lib/docker`
 * Otherwise
     * Create a directory for the mount: `$ sudo mkdir /var/lib/docker`
+* Query the UUID of the partition by running similar to the following where you use the appropriate device: `$ blkid /dev/sdb1`
+    * Make a note of the UUID
 * Setup new ext4 partition to automount by editing `/etc/fstab` and adding the line below:
 
-```/dev/sdb1       /var/lib/docker ext4    defaults        0       1```
+```/dev/disk/by-uuid/<UUID>       /var/lib/docker ext4    defaults        0       1```
 
 # Troubleshooting
 ## Docker build fails and complains about network connectivity when the network is up
