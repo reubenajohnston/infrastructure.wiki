@@ -73,10 +73,4 @@
 * For its `Network connection` setting, specify `Custom` and then select `VMnet1 (Host-only)` from the combobox
 
 # Troubleshooting
-* VM freezing after updating to 17.5 (see [here](https://communities.vmware.com/t5/VMware-Workstation-Pro/I-found-a-bug-for-the-VMware-Workstation-17-Pro-17-5-0-build/td-p/2994182) and [here](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v))
-    * Make sure that hyper-v is disabled (if you are on Windows)
-    * Add the following virtual keyboard options in your *.vmx (back it up first!)
-    ```
-    keyboard.allowBothIRQs = FALSE
-    keyboard.vusb.enable = TRUE
-    ```
+* VMware has had issues with hyper-v being enabled (on Windows); it might help to disable hyper-v if there are crashing and hangs in Workstation
