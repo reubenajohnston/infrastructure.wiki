@@ -1,9 +1,10 @@
 # General information
 * To access licensed VMware products, you first need to create a Broadcom account
     * Go [here](https://profile.broadcom.com/web/registration) and complete registration with your email, then login
-* VMware product options
-    * For PCs running Linux- or Windows-based host OS, install latest VMware Workstation Pro: [download instructions](https://knowledge.broadcom.com/external/article?articleNumber=344595)
-    * For PCs running Apple-based host OS, install latest VMware Fusion Pro: [download instructions](https://knowledge.broadcom.com/external/article/315638/download-and-install-vmware-fusion.html)
+* VMware desktop hypervisor options
+    * For PCs running Linux- or Windows-based host OS, install latest VMware Workstation Pro
+    * For PCs running Apple-based host OS, install latest VMware Fusion Pro
+    * Broadcom link is [here](https://techdocs.broadcom.com/jp/ja/vmware-cis/desktop-hypervisors.html)
 * VMware product documentation
     * [VMware Workstation Pro documentation](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/17-0.html)
     * [VMware Fusion Pro documentation](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/13-0.html)
