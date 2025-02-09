@@ -1,14 +1,12 @@
 # General information
-* To access licensed VMware products, JHUISI students and faculty must first have a subscription (PoC is Chris Venghaus)
-    * You will receive an email with account information from `info@itacademy.brightspace.com`
-    * Create an account and login to [itacademy.vmware.com](https://itacademy.vmware.com)
-    * Use the site to download VMware products and activation details 
-* VMware product documentation
-    * [Website](https://docs.vmware.com/)
-    * [Virtual networking concepts](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/techpaper/virtual_networking_concepts.pdf)
+* To access licensed VMware products, you first need to create a Broadcom account
+    * Go [here](https://profile.broadcom.com/web/registration) and complete registration with your email, then login
 * VMware product options
-    * For PCs running Linux- or Windows-based host OS, install latest VMware Workstation ([docs](https://docs.vmware.com/en/VMware-Workstation-Pro))
-    * For PCs running Apple-based host OS, install latest VMware Fusion ([docs](https://docs.vmware.com/en/VMware-Fusion))
+    * For PCs running Linux- or Windows-based host OS, install latest VMware Workstation Pro: [download instructions](https://knowledge.broadcom.com/external/article?articleNumber=344595)
+    * For PCs running Apple-based host OS, install latest VMware Fusion Pro: [download instructions](https://knowledge.broadcom.com/external/article/315638/download-and-install-vmware-fusion.html)
+* VMware product documentation
+    * [VMware Workstation Pro documentation](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/17-0.html)
+    * [VMware Fusion Pro documentation](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/13-0.html)
 # Create a new VM
 * Select File->New Virtual Machine
 * At the welcome dialog, select “Custom (advanced)” and click “Next”
