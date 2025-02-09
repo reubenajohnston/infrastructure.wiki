@@ -19,20 +19,18 @@ The network architecture details are depicted in the diagram below.
 # General steps
 1. Obtain VMware and install it (see [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare))
 1. Setup VMnet1 private network as detailed [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare).
-1. Create Ubuntu Server, CentOs, and Kali VMs (all with Docker)
-    1. Ubuntu Server VMs
-        1. Create Ubuntu server VM as described on [Ubuntu-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Ubuntu-x86-64-VM)
-        1. Install Docker in the Ubuntu server VM as described on [Docker-on-Ubuntu](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Ubuntu)
-        1. Clone the Ubuntu Server VM into a second instance that will be used for the target host (main instance will be the main infrastructure host)
-    1. CentOS VM
-        1. Create CentOS VM as described on [CENTOS-Stream-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/CENTOS-Stream-x86-64-VM).  This will be used for the identity management host.
-        1. Install Docker in the CentOS VM as described on [Docker-On-CENTOS](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-CENTOS)
-    1. Kali VM
-        1. Create Kali VM as described on [Kali-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Kali-x86-64-VM)
-        1. Install Docker in the Kali VM as described on [Docker-On-Kali](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Kali)
+1. Create a VM as detailed [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare)
+1. Create Ubuntu Server VM with Docker
+    1. Create Ubuntu server VM as described on [Ubuntu-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Ubuntu-x86-64-VM)
+    1. Install Docker in the Ubuntu server VM as described on [Docker-on-Ubuntu](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Ubuntu)
+1. Create a VM as detailed [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare)
+    1. Create Kali VM as described on [Kali-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Kali-x86-64-VM)
+    1. Install Docker in the Kali VM as described on [Docker-On-Kali](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Kali)
+1. Optional step: Clone the Ubuntu Server VM to an archive copy
+1. Clone the Ubuntu Server VM into a second instance that will be used for the target host (main instance will be the main infrastructure host)
 1. Follow the [infrastructureVm-README.md](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/UbuntuServerX86-64/infrastructureVm-README.md) to setup networking in the main infrastructure host
 1. Follow the [targetVm-README.md](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/UbuntuServerX86-64/targetVm-README.md) to setup networking in the target host
-1. Setup networking in the attack host
+1. Setup networking in the Kali attack host
     1. Open nm-connection-editor and setup eth0 and eth1 adapters
     1. Install a localhost resolver by following the instructions [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/Localhost-resolver).  It is also possible that we can configure NetworkManager to address the DNS resolution problem in Kali, to eliminate this step.
 1. Install Portainer as described [here](Portainer)
