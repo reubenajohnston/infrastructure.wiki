@@ -4,7 +4,7 @@
 * VMware desktop hypervisor options
     * For PCs running Linux- or Windows-based host OS, install latest VMware Workstation Pro
     * For PCs running Apple-based host OS, install latest VMware Fusion Pro
-    * Broadcom link is [here](https://techdocs.broadcom.com/jp/ja/vmware-cis/desktop-hypervisors.html)
+    * Broadcom link is [here](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors.html)
 * VMware product documentation
     * [VMware Workstation Pro documentation](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/17-0.html)
     * [VMware Fusion Pro documentation](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/13-0.html)
