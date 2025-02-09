@@ -4,10 +4,8 @@
 * VMware desktop hypervisor options
     * For PCs running Linux- or Windows-based host OS, install latest VMware Workstation Pro
     * For PCs running Apple-based host OS, install latest VMware Fusion Pro
-    * Broadcom link is [here](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors.html)
-* VMware product documentation
-    * [VMware Workstation Pro documentation](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/workstation-pro/17-0.html)
-    * [VMware Fusion Pro documentation](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors/fusion-pro/13-0.html)
+    * Broadcom download page is [here](https://www.broadcom.com/support/download-search)
+* VMware product documentation can be found [here](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors.html)
 # Create a new VM
 * Select File->New Virtual Machine
 * At the welcome dialog, select “Custom (advanced)” and click “Next”
