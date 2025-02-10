@@ -17,29 +17,35 @@ The network architecture details are depicted in the diagram below.
 ![image](https://github.com/jhu-information-security-institute/infrastructure/assets/11320686/08a1290f-e5f2-4ff7-82f4-61941a80decd)
 
 # General steps
+## Setup
 1. Create a VMs folder
 1. Obtain VMware and install it (see [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare))
 1. Setup VMnet1 private network as detailed [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare).
+## Create Ubuntu Server VM base
 1. Create a subfolder in your VMs folder for an Ubuntu server VM (e.g., VMs/Ubuntu-24.04.1)
 1. Create a VM inside your folder created above, as detailed [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare)
 1. Install Ubuntu Server with Docker into the VM created above
     1. Follow steps here to install Ubuntu [Ubuntu-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Ubuntu-x86-64-VM)
     1. Install Docker in the Ubuntu server VM as described on [Docker-on-Ubuntu](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Ubuntu)
+1. Optional step: Create a subfolder in your VMs folder for an Ubuntu server VM archive (e.g., VMs/archives/Ubuntu-24.04.1)
+1. Optional step: Clone the Ubuntu Server VM to an archive copy inside your folder created above
+## Create Kali VM
 1. Create a subfolder in your VMs folder for a Kali VM (e.g., VMs/Kali-2024.4)
 1. Create a VM inside your folder created above, as detailed [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare)
 1. Install Kali with Docker into the VM created above
     1. Follow steps here to install Kali [Kali-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Kali-x86-64-VM)
     1. Install Docker in the Kali VM as described on [Docker-On-Kali](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Kali)
-1. Create a subfolder in your VMs folder for an Ubuntu server VM archive (e.g., VMs/archives/Ubuntu-24.04.1)
-1. Optional step: Clone the Ubuntu Server VM to an archive copy inside your folder created above
-1. In VMware, rename your initial Ubuntu Server VM to designate it as the infrastructure host (e.g., Ubuntu-24.04.1-infrastructure)
+## Clone the Ubuntu VM and setup names
 1. Create another folder in your VMs folder for an Ubuntu server VM to use for your target VM (e.g., VMs/archives/Ubuntu-24.04.1-target)
-1. Clone the original Ubuntu Server VM into a second instance inside your folder created above that will be used for the target host
+1. Clone the original Ubuntu Server VM into a second instance inside your folder created above that will be used for the target host (e.g., name it Ubuntu-24.04.1-target)
+1. In VMware, rename your initial Ubuntu Server VM to designate it as the infrastructure host (e.g., Ubuntu-24.04.1-infrastructure)
+## Setup networking services for the Ubuntu VMs
 1. Follow the [infrastructureVm-README.md](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/UbuntuServerX86-64/infrastructureVm-README.md) to setup networking in the main infrastructure host
 1. Follow the [targetVm-README.md](https://github.com/jhu-information-security-institute/infrastructure/blob/main/networking/UbuntuServerX86-64/targetVm-README.md) to setup networking in the target host
-1. Setup networking in the Kali attack host
+## Setup networking in the Kali attack host
     1. Open nm-connection-editor and setup eth0 and eth1 adapters
     1. Install a localhost resolver by following the instructions [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/Localhost-resolver).  It is also possible that we can configure NetworkManager to address the DNS resolution problem in Kali, to eliminate this step.
+## Install Portainer
 1. Install Portainer as described [here](Portainer)
 
 # Verify VM setup
