@@ -22,12 +22,13 @@ The network architecture details are depicted in the diagram below.
 1. Setup VMnet1 private network as detailed [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare).
 1. Create a subfolder in your VMs folder for an Ubuntu server VM (e.g., VMs/Ubuntu-24.04.1)
 1. Create a VM inside your folder created above, as detailed [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare)
-1. Create Ubuntu Server VM with Docker
-    1. Create Ubuntu server VM as described on [Ubuntu-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Ubuntu-x86-64-VM)
+1. Install Ubuntu Server with Docker into the VM created above
+    1. Follow steps here to install Ubuntu [Ubuntu-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Ubuntu-x86-64-VM)
     1. Install Docker in the Ubuntu server VM as described on [Docker-on-Ubuntu](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Ubuntu)
 1. Create a subfolder in your VMs folder for a Kali VM (e.g., VMs/Kali-2024.4)
 1. Create a VM inside your folder created above, as detailed [here](https://github.com/jhu-information-security-institute/infrastructure/wiki/VMWare)
-    1. Create Kali VM as described on [Kali-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Kali-x86-64-VM)
+1. Install Kali with Docker into the VM created above
+    1. Follow steps here to install Kali [Kali-x86-64-VM](https://github.com/jhu-information-security-institute/infrastructure/wiki/Kali-x86-64-VM)
     1. Install Docker in the Kali VM as described on [Docker-On-Kali](https://github.com/jhu-information-security-institute/infrastructure/wiki/Docker-On-Kali)
 1. Create a subfolder in your VMs folder for an Ubuntu server VM archive (e.g., VMs/archives/Ubuntu-24.04.1)
 1. Optional step: Clone the Ubuntu Server VM to an archive copy inside your folder created above
