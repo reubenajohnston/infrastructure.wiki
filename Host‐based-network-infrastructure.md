@@ -49,7 +49,7 @@ The network architecture details are depicted in the diagram below.
 1. Install Portainer as described [here](Portainer)
 
 # Verify VM setup
-Perform the following steps on both the infrastructure and target VMs to confirm DNS and routing are working in our netsec-docker.isi.jhu.edu subnet and with the Internet.
+Perform the following steps on your VMs to confirm DNS and routing are working in our netsec-docker.isi.jhu.edu subnet and with the Internet.
 * Run `ifconfig` to confirm ip addresses are correct
 * Ensure DNS is setup properly by testing both an internet host and netsec-docker host
   * `$ nslookup www.google.com`
