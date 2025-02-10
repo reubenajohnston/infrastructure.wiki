@@ -1,9 +1,11 @@
 # General information
+* VMware Fusion Pro and Workstation Pro are now available for free for both personal and business use ([reference](https://blogs.vmware.com/cloud-foundation/2024/11/11/vmware-fusion-and-workstation-are-now-free-for-all-users))
 * To access licensed VMware products, you first need to create a Broadcom account
     * Go [here](https://profile.broadcom.com/web/registration) and complete registration with your email, then login
 * VMware desktop hypervisor options
     * For PCs running Linux- or Windows-based host OS, install latest VMware Workstation Pro
     * For PCs running Apple-based host OS, install latest VMware Fusion Pro
+    * Download links below were obtained from [here](https://knowledge.broadcom.com/external/article/368667/download-and-license-vmware-desktop-hype.html)
     * Broadcom download page for VMware Fusion Pro is [here](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion)
     * Broadcom download page for VMware Workstation Pro is [here](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro)
 * VMware product documentation can be found [here](https://techdocs.broadcom.com/us/en/vmware-cis/desktop-hypervisors.html)
