@@ -73,3 +73,6 @@ Perform the following steps on your VMs to confirm DNS and routing are working i
         ```
     * Make sure to revert it back afterwards; otherwise, your netsec-docker.isi.jhu.edu DNS might have issues
 * If your container build fails due to DNS not working, follow the 'Specify DNS servers for Docker' [here](https://docs.docker.com/engine/install/troubleshoot)
+* Misconfiguration or improper execution of steps in the sequence might result in loss of internet connectivity for your VM.  If this happens, check that you do not have multiple default routes.  If that is the case, your VM might be using a non-existent route to try and reach the internet.
+    * Query the routes by using: `$ ip route show`
+    * Delete an extra default route by using the information above to diagnose the one that should be removed and then running a similar command to the following: `ip route delete default via <ROUTE-IP-ADDRESS-TO-DELETE> dev <VIRTUAL-INTERFACE-DEVICE>`
