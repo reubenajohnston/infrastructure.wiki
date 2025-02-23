@@ -63,7 +63,7 @@
 # Troubleshooting
 ## Docker build fails and complains about network connectivity when the network is up
 * It is possible that it failed previously during a build and the network was down but it has cached at a bad state.  Run the build and add the `--no-cache` option to force starting the build from a clean state.
-* It might help to specify DNS servers for Docker, see the section entitled 'Specify DNS servers for Docker' [here](https://docs.docker.com/engine/install/troubleshoot)
+* If Docker builds are failing with the apt commands, DNS might not be working in the containers.  To setup DNS servers for Docker, use the instructions below and see the section entitled 'Specify DNS servers for Docker' [here](https://docs.docker.com/engine/install/troubleshoot)
     * Create a file `/etc/docker/daemon.json` with the following contents
     ```
     {
