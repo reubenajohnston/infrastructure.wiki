@@ -36,7 +36,8 @@
     ```
 * As `su`, run an update
     * `# apt-get update`
-* Install VMware tools as detailed [here](VMWare)
+* Install VMware tools as detailed [here](VMWare) in the Kali tweaks section
+    * Some Kali specific steps are [here](https://www.kali.org/docs/virtualization/install-vmware-guest-tools)
 * Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
 * As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
 * Use nm-connection-editor to ensure configurations exist for your network interfaces and then enable those interfaces
