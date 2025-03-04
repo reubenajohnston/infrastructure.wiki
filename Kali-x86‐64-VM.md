@@ -34,12 +34,12 @@
     # See https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/
     deb http://http.kali.org/kali kali-last-snapshot main contrib non-free
     ```
-* Install VMware tools as detailed [here](VMWare)
+* As `su`, run an update
+    * `# apt-get update`* Install VMware tools as detailed [here](VMWare)
 * Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
 * As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
 * Use nm-connection-editor to ensure configurations exist for your network interfaces and then enable those interfaces
-* As `su`, run an update
-    * `# apt-get update`
+
 * Disable screen locker and power saver settings (it's a VM, let host OS do this)
     * Turn off screen locker in Settings, Session and Startup, Application Autostart tab
     * Settings->Power Manager
