@@ -1,6 +1,8 @@
 <img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
 <img src="https://user-images.githubusercontent.com/11320686/74438968-47078900-4e39-11ea-8d33-d6acc3f0b554.png" width="50">
 
+**This was tested with Kali 2024.4!**
+
 # Prerequisites
 * Install Vmware Workstation or Fusion (download and licensing details [here](VMWare))
 * Download the latest, 64-bit Kali *.iso [here](https://www.kali.org/downloads)
