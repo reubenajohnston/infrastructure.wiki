@@ -27,14 +27,14 @@
 * When installation finishes, detach the *.iso from the virtual DVD drive and shut down the VM
 * Snapshot your VM, and name it "Clean install, no setup"
 * Boot the Kali VM
-* Install VMware tools as detailed [here](VMWare)
-* Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
-* As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
 * As `su`, edit `/etc/apt/sources.list` to set it to use last snapshot (i.e., not rolling)
     ```
     # See https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/
     deb http://http.kali.org/kali kali-last-snapshot main contrib non-free
     ```
+* Install VMware tools as detailed [here](VMWare)
+* Create a shared folder between the host and the VM for file transfers, as detailed [here](VMWare)
+* As `su`, safely update /etc/passwd, /etc/shadow and /etc/group (mostly to create all the default groups) `# update-passwd`
 * Use nm-connection-editor to ensure configurations exist for your network interfaces and then enable those interfaces
 * As `su`, run an update
     * `# apt-get update`
