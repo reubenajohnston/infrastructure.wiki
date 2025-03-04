@@ -49,6 +49,7 @@
 * Install terminator and gparted packages
     * `sudo apt-get install terminator gparted`
 * Set terminator as a Favorite
+* If you prefer bash, run: `$ chsh -s /bin/bash <USERNAME>`
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
 # Notes
