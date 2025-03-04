@@ -61,6 +61,7 @@
 * Change default shell to bash (run as your user): `$ chsh -s /bin/bash`
 
 # Useful websites
+* https://www.kali.org/docs/virtualization/install-vmware-guest-tools
 * https://www.kali.org/news/official-kali-linux-docker-images/
 * https://gitlab.com/kalilinux/build-scripts/kali-docker
 * https://medium.com/@airman604/installing-docker-in-kali-linux-2017-1-fbaa4d1447fe
