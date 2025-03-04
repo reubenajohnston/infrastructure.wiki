@@ -1,6 +1,8 @@
 <img src="https://user-images.githubusercontent.com/11320686/74439017-669eb180-4e39-11ea-8791-d85a1bc65c25.png" width="50">
 <img src="https://user-images.githubusercontent.com/11320686/211886477-5f9ffe1b-3cef-4abf-9e8a-90558e021d40.png" width="50">
 
+**This was tested with Ubuntu 24.04!**
+
 # Prerequisites
 * Install Vmware Workstation or Fusion (download and licensing details [here](VMWare))
 * Download the latest, 64-bit Ubuntu Server **LTS** *.iso [here](https://ubuntu.com/download/server)
