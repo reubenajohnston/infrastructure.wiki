@@ -14,13 +14,13 @@ Setup:
 1. Create your inventory files in the `inventory` folder.  E.g., create `01-attack.yml` with the following contents
     ```
     kali2024:
-      hosts:
-        localhost:
+      hosts: localhost
     ```
 1. Create your `all.yml` variables file in the `inventory/group_vars` folder.  Example contents are:
     ```
     ansible_connection: ssh
     ansible_port: 2222
+    ansible_ssh_private_key_file: ~/.ssh/id_ed25519
     ```
 1. Verify the inventory: `(ansible)$ ansible-inventory -i inventory --list`
 1. Ping the hosts in your inventory: `(ansible)$ ansible <HOSTNAME> -m ping -i inventory`
