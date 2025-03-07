@@ -13,7 +13,7 @@ Setup:
 1. Create your inventory.ini file
     ```
     [<HOSTNAME>]
-    localhost:2222 ansible_connection=ssh ansible_ssh_user=<USERNAME> ansible_ssh_private_key_file=~/.ssh/id_ed25519
+    localhost:2222 ansible_connection=ssh
     ```
 1. Verify the inventory: `(ansible)$  ansible-inventory -i inventory.ini --list`
 1. Ping the kali2024 group in your inventory: `(ansible)$ ansible ctl -m ping -i inventory.ini`
