@@ -23,7 +23,7 @@ Setup:
     ansible_ssh_private_key_file: ~/.ssh/id_ed25519
     ```
 1. Verify the inventory: `(ansible)$ ansible-inventory -i inventory --list`
-1. Ping the hosts in your inventory: `(ansible)$ ansible <HOSTNAME> -m ping -i inventory`
+1. Ping the hosts in your inventory: `(ansible)$ ansible <HOSTNAME> -m ping -i inventory -u <USERNAME>`
 
 
 
