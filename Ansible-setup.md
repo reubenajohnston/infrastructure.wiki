@@ -10,20 +10,20 @@ Setup:
 1. Create a venv: `$ python3 -m venv ansible`
 1. Activate your new venv: `$ source ansible/bin/activate`
 1. Install ansible into the venv: `(ansible)$ pip install ansible`
-1. Create your inventory and inventory/group_vars folders
-1. Create your inventory files in the inventory folder.  E.g., create 01-attack.yml with the following contents
+1. Create your `inventory` and `inventory/group_vars` folders
+1. Create your inventory files in the `inventory` folder.  E.g., create `01-attack.yml` with the following contents
     ```
     kali2024:
       hosts:
         localhost:
     ```
-1. Create your all.yml variables file in the inventory/group_vars folder.  Example contents are:
+1. Create your `all.yml` variables file in the `inventory/group_vars` folder.  Example contents are:
     ```
     ansible_connection: ssh
     ansible_port: 2222
     ```
 1. Verify the inventory: `(ansible)$ ansible-inventory -i inventory --list`
-1. Ping the kali2024 group in your inventory: `(ansible)$ ansible <HOSTNAME> -m ping -i inventory`
+1. Ping the hosts in your inventory: `(ansible)$ ansible <HOSTNAME> -m ping -i inventory`
 
 
 
