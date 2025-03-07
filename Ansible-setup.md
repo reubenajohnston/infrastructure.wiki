@@ -3,7 +3,7 @@ Prerequisites:
 * Install sshpass: `$ sudo apt-get install sshpass`
 * Create ssh keys for your user: `$ ssh-keygen -t ed25519 -f id_ed25519 -C <USERNAME>`
 * Copy the id_ed25519.pub contents into ~/.ssh/authorized_keys
-* Copy the key to the container: `$ ssh-copy-id -i ~/.ssh/id_ed25519 -p 2222 <USERNAME>@localhost`
+* Copy the key to the container: `$ ssh-copy-id -i ~/.ssh/id_ed25519.pub -p 2222 <USERNAME>@localhost`
 * Test the key: `$ ssh -i ~/.ssh/id_ed25519 <USERNAME>@localhost -p 2222`
 
 Setup:
