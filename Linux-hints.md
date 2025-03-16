@@ -3,3 +3,5 @@
     ```
     Defaults        timestamp_timeout=-1 #negative minutes for infinite time between password prompts; use 0 for always prompt password; use >0 for minutes between
     ```
+# Terminal tips
+* Pipe applications with extensive terminal output to `less`, to walk through long files (also described as scrolling with a keyboard)
