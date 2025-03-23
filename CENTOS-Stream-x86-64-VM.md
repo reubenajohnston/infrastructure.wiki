@@ -29,8 +29,6 @@
     * Settings->Power
 * Install the epel-release package
     * `$ sudo yum install epel-release`
-* Install terminator and gparted packages
-    * `$ sudo yum install terminator gparted`
 * Add user to sudo
     * Run visudo and ensure the following line is uncommented (should appear exactly as below, with prefix `%`)
     ```
@@ -38,7 +36,6 @@
     ```
     * `# usermod -aG wheel <USERNAME>`
     * Reboot (to take effect)
-* Set terminator as a Favorite
 * Shut the VM down, snapshot your VM, and name it "Clean install"
 
 # Networking
