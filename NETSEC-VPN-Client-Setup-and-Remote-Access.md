@@ -38,8 +38,4 @@
 * If you are lazy, from your VM, run `$ xhost +localhost` (see https://wiki.archlinux.org/title/Xhost), otherwise, you can likely do the xauth details in the next session
 * SSH into the desired system using the `-X` option for X11 forwarding.  E.g., `$ ssh -X ctf1.netsec.isi.jhu.edu`.  If you did not setup DNS, you will have to use the actual IP address for the host.
 * From the remote SSH session, invoke the application that you would like to run locally with X11 forwarding (e.g., wireshark), and you should have the application open locally on your system via X11
-
-## Setup xauth with remote host (I have not verified these instructions)
-* Generate a MIT_MAGIC_COOKIE-1 by running on VM: $ mcookie
-* Get hash by running on VM: $ xauth list
-* Share cookie with remote host's X11 server by running (on remote host): $ xauth add attack/unix$DISPLAY . <COOKIEHASH>
+* Setup xauth with remote host using the instructions [here](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali%E2%80%90RPI-X11-forwarding)
