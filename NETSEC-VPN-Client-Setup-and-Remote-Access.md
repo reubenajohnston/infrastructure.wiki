@@ -29,7 +29,12 @@
     $ sudo wg-quick up wg0
     $ sudo wg-quick down wg0
     ```
-1. If DNS is not passing through to 172.16.0.10, you can use `/etc/hosts` to manually create FQDN entries for `*.netsec.isi.jhu.edu` hosts that you will use frequently
+1. If DNS is not passing through to 172.16.0.10, you can
+    * Either use `/etc/hosts` to manually create FQDN entries for `*.netsec.isi.jhu.edu` hosts that you will use frequently
+    * Or specify the nameserver in the interface configuration and install systemd-resolved
+        ```
+        $ sudo apt-get install systemd-resolved
+        ```
 
 # Remote Access
 * Connect to the NETSEC VPN
