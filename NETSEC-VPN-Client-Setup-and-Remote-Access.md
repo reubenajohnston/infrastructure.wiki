@@ -20,7 +20,7 @@
     [Peer]
     PublicKey = $SERVERPUBKEY
     Endpoint = 128.220.249.5:51820
-    AllowedIPs = 0.0.0.0/0
+    AllowedIPs = 172.16.0.0/16
     PersistentKeepalive = 25
     EOF
     ```
@@ -44,3 +44,6 @@
 * SSH into the desired system using the `-X` option for X11 forwarding.  E.g., `$ ssh -X ctf1.netsec.isi.jhu.edu`.  If you did not setup DNS, you will have to use the actual IP address for the host.
 * From the remote SSH session, invoke the application that you would like to run locally with X11 forwarding (e.g., wireshark), and you should have the application open locally on your system via X11
 * Setup xauth with remote host using the instructions [here](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali%E2%80%90RPI-X11-forwarding)
+
+# Links
+* https://www.kali.org/blog/wireguard-on-kali
