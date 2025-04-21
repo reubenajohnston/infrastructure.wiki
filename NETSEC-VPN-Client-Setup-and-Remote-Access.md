@@ -39,7 +39,11 @@
 
 # Remote Access
 * Connect to the NETSEC VPN
-* Remotely log in to one of the NETSEC hosts (e.g., `attack1` or `attack2`) via ssh with your username and temporary password.  When prompted to change it, provide a new password that will be used for all subsequent logins.  Please make sure to use: `$ ssh attack2.netsec.isi.jhu.edu` and do not use `$ ssh <USERNAME>@attack2.netsec.isi.jhu.edu` on the first login.  If you do, it tries to login with a local <username> account that will not exist.
+* Remotely log in to one of the NETSEC hosts (e.g., `attack1` or `attack2`) via ssh with your username and temporary password.  When prompted to change it, provide a new password that will be used for all subsequent logins.  On the first login, please make sure to use: 
+    ```
+    $ ssh <HOSTNAME>.netsec.isi.jhu.edu -l <USERNAME>@NETSEC.ISI.JHU.EDU
+    ``` 
+Otherwise, it tries to login with a local <username> account that will not exist.
 * If you are lazy, from your VM, run `$ xhost +localhost` (see https://wiki.archlinux.org/title/Xhost), otherwise, you can likely do the xauth details in the next session
 * SSH into the desired system 
     * Optionally, SSH using `-X` and setup xauth with remote host using the instructions [here](https://github.com/jhu-information-security-institute/NwSec/wiki/Kali%E2%80%90RPI-X11-forwarding)
