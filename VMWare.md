@@ -76,3 +76,7 @@
 
 # Troubleshooting
 * VMware has had issues with hyper-v being enabled (on Windows); it might help to disable hyper-v if there are crashing and hangs in Workstation
+* VMware on linux needs to update permissions for virtual network devices
+    * https://knowledge.broadcom.com/external/article/315331/using-virtual-ethernet-adapters-in-pomis.html
+<img width="411" height="300" alt="Screenshot From 2026-03-05 22-10-52" src="https://github.com/user-attachments/assets/89b7fa7e-5a8a-4838-8952-4ee6b705a25d" />
+<img width="709" height="318" alt="Screenshot From 2026-03-05 22-17-17" src="https://github.com/user-attachments/assets/b0ccee38-86c7-44e6-a6aa-108e5d3f9d03" />
