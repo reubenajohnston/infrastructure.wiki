@@ -7,7 +7,7 @@ Prerequisites:
 * Test the key: `$ ssh -i ~/.ssh/id_ed25519 <USERNAME>@localhost -p 2222`
 
 Setup:
-1. Create a venv: `$ python3 -m venv ansible`
+1. Create a venv (note: this command creates the venv files in your current directory): `$ python3 -m venv ansible`
 1. Activate your new venv: `$ source ansible/bin/activate`
 1. Install ansible into the venv: `(ansible)$ pip install ansible`
 1. Create your `inventory` and `inventory/group_vars` folders
