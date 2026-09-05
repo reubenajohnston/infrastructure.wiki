@@ -1,4 +1,4 @@
-# General information
+# Download Broadcom VMware
 * VMware Fusion Pro and Workstation Pro are now available for free for both personal and business use ([reference](https://blogs.vmware.com/cloud-foundation/2024/11/11/vmware-fusion-and-workstation-are-now-free-for-all-users))
 * To access licensed VMware products, you first need to create a Broadcom account
     * Go [here](https://profile.broadcom.com/web/registration) and complete registration with your email, then login
